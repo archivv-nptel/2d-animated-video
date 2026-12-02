@@ -69,3 +69,7 @@ python3.12 build.py --from-stage render --jobs 3
 | 12:34 | A voice on the main road |
 | 13:17 | Two bundles |
 | 15:21 | The red letter |
+
+## Episode 3
+
+[The Clock That Would Not Stop](EPISODE_03.md) is a separate original story using the same cast and pipeline. Its dedicated Actions workflow builds and verifies the full episode on pull requests and supports manual runs after merge.

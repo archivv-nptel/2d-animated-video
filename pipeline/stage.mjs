@@ -296,13 +296,97 @@ export async function makeStage(width=1920,height=1080) {
     type('Midnight',58,288,56,'#f3e1bb','left','DejaVu Serif','bold');type('Deal',58,347,57,'#f3e1bb','left','DejaVu Serif','bold');
     s.restore();
   }
+
+  // Episode 3 uses the same cast and scenery, with new clock blocking and inserts.
+  function brassClock(x,y,r,minute,forward=false){
+    world();s.save();s.translate(x,y);
+    ell(0,4,r+6,r+6,'#292620');ell(0,0,r,r,'#96723e','#332a22',2);
+    ell(0,0,r*.86,r*.86,'#e2cda1','#624d35',2);
+    for(let i=0;i<12;i++){
+      const a=i*TAU/12-Math.PI/2;
+      stroke([Math.cos(a)*r*.69,Math.sin(a)*r*.69,Math.cos(a)*r*.79,Math.sin(a)*r*.79],'#624d35',Math.max(1,r*.025));
+      if(i%3===0)type(String(i||12),Math.cos(a)*r*.55,Math.sin(a)*r*.55+r*.07,r*.19,'#3b3329');
+    }
+    const hand=(value,len,width)=>{const a=value*TAU-Math.PI/2;stroke([0,0,Math.cos(a)*r*len,Math.sin(a)*r*len],'#39322d',width);};
+    hand((2+minute/60)/12,.46,Math.max(2,r*.045));hand(minute/60,.69,Math.max(1.5,r*.032));
+    hand((forward?T:-T)/60,.75,Math.max(1,r*.012));ell(0,0,r*.045,r*.045,'#885343');
+    s.restore();
+  }
+  function clockTitle(){
+    screen();const a=clamp(0,Math.min(elapsed/.7,(7-elapsed)/.9),1);if(!a)return;
+    s.save();s.globalAlpha=a;rect(38,132,530,206,'rgba(10,18,32,.76)');
+    type('EPISODE 3',60,173,19,'#dfbd83','left','DejaVu Sans','bold');
+    type('The Clock That',58,232,43,'#f3e1bb','left','DejaVu Serif','bold');
+    type('Would Not Stop',58,291,43,'#f3e1bb','left','DejaVu Serif','bold');s.restore();
+  }
+  function clockScene(k){
+    const sid=scene.id,who=shot.speaker,minute=sid<9?17+((sid===1||sid===4)?(1-P)*4:0):17+smooth(P);
+    const focus=who==='R'?305:who==='W'?490:who==='G'?650:685;
+    if(k==='clockext'){
+      camera(1.02+.06*P,520,270);plate('shop-exterior');lamp(543,224,.95);
+      if(sid===1){brassClock(676,388,37,minute);clockTitle();}
+      else {world();rect(500,282,133,45,'#dccca5');type('NO MIDNIGHT',566,300,11,'#493a32');type('DELIVERIES',566,316,12,'#493a32');}
+      return;
+    }
+    if(k==='clocktable'||k==='clockpaper'){
+      camera(1.02+.03*P);tablebase();
+      if(k==='clocktable'){
+        shadow(480,375,144,19);brassClock(480,262,119,minute,sid>=9);
+        if(sid<9)light(476,258,170,'116,181,210',.08+.04*Math.sin(T*2));
+        if(sid===1)type('R. GUPTA',480,418,19,'#dccba4');
+      }else{
+        prop('envelope',239,335,180,108,-.18);world();s.save();s.translate(484,266);s.rotate(-.04);
+        rect(-234,-145,468,290,'#d9c5a0');rect(-226,-137,452,274,'#eddbb4');
+        const lines=sid===7?['Give back the minute','that was taken.']:['Thank you for leaving','the gate open.','The keeper is home now.'];
+        lines.forEach((line,i)=>type(line,0,-48+i*48,31,'#74423a','center','Kalam'));
+        s.restore();
+      }return;
+    }
+    if(k==='clockroad'){
+      camera(1.02+.03*P);road(false,sid===5?.62:1);pickup(455+22*Math.sin(T*.12),366,1.11,'side',false,true);nearBushes();return;
+    }
+    if(k==='clockphone'){
+      camera(1.02+.06*P);tablebase();prop('landline',475,265,315,170,.015*Math.sin(T*6));light(480,260,165,'106,172,205',.1);return;
+    }
+    if(k==='clockshop'){
+      const wide=shot.camera==='medium two-shot'||who==='N';
+      camera(wide?1.02:1.24+.07*P,wide?480:focus,250);plate('shop-interior');
+      actor('R',302,484,.98,1);plate('counter');prop('ledger',230,404,73,29);prop('landline',798,411,50,29);
+      if(sid<=4)brassClock(390,387,35,minute);
+      if(sid>=11)prop('envelope',402,403,65,39,-.1);
+      if(sid>=4)actor('W',516,529,1.06,-1);
+      actor('J',717,535,1.03,-1);return;
+    }
+    if(k==='clockoutside'){
+      camera(1.05+.045*P,480,270);plate('shop-exterior');lamp(544,224,.9);bicycle(815,435,.85,false);
+      actor('R',260,482,.92,1);actor('W',490,492,.98,who==='J'?1:-1);actor('J',700,490,.95,-1);
+      brassClock(400,424,29,minute);return;
+    }
+    if(k==='clockgate'||k==='clockhall'||k==='clockghost'){
+      const gate=k==='clockgate',ghost=k==='clockghost';
+      camera(shot.camera==='medium two-shot'||who==='N'?1.02:1.18+.08*P,ghost?focus:480,251);
+      plate(gate?'entrance':'haveli');
+      if(gate){pickup(180,343,.63,'side',false,false);actor('R',435,491,.89,1);actor('J',658,492,.95,-1,{gesture:who==='J'?shot.gesture:'torch'});beam(590,270,-220,18,36,.28);}
+      else {
+        world();rect(444,359,86,91,'#534e4a');path([433,359,542,359,530,346,447,346],'#8b8170','#3a3a36',2);
+        brassClock(488,328,31,minute,sid>=9);
+        actor('R',235,482,.87,1);actor('J',359,484,.90,1);
+        if(ghost)actor('G',690,482,1.0,-1,{emotion:who==='G'?shot.emotion:'calm'});
+      }
+      if(sid===9&&gate){world();light(530+160*smooth(P),275,220,'255,215,145',.21*Math.sin(Math.PI*P));}
+      return;
+    }
+    throw Error('Unmapped episode 3 stage '+k);
+  }
+
   function draw(sc,local){
     scene=scenes[sc-1];F=scene.in_frame+local;T=F/24;
     shot=scene.shots.find(q=>F>=q.cut&&F<q.cutEnd)||scene.shots.at(-1);
     elapsed=(F-shot.cut)/24;P=clamp(0,(F-shot.cut)/Math.max(1,shot.cutEnd-shot.cut-1),1.0);
     screen();rect(0,0,960,540,'#263344');
     const k=shot.stage;
-    if(k==='ext'){camera(1.015+.085*smooth(P),520,264);plate('shop-exterior');lamp(543,224,1.05);title();}
+    if(ep.episode===3&&k.startsWith('clock'))clockScene(k);
+    else if(k==='ext'){camera(1.015+.085*smooth(P),520,264);plate('shop-exterior');lamp(543,224,1.05);title();}
     else if(['phone','ledger','landline','mobile'].includes(k))shop(k);
     else if(k==='cashdream'||k==='rajudream')thought(k==='rajudream');
     else if(k==='bedroom')sleep();

@@ -1,0 +1,633 @@
+{
+  "title": "Episode 3: The Clock That Would Not Stop",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "sample_rate": 48000,
+  "cast": {
+    "N": {
+      "name": "Narrator",
+      "voice": "bm_george",
+      "speed": 0.95,
+      "lang": "en-gb"
+    },
+    "R": {
+      "name": "Ram Bharose",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "lang": "en-us"
+    },
+    "J": {
+      "name": "Raju",
+      "voice": "am_puck",
+      "speed": 0.98,
+      "lang": "en-us"
+    },
+    "W": {
+      "name": "Raghunath",
+      "voice": "bm_daniel",
+      "speed": 0.94,
+      "lang": "en-gb"
+    },
+    "G": {
+      "name": "Rampal Gupta / Stranger",
+      "voice": "am_onyx",
+      "speed": 0.9,
+      "lang": "en-us"
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "The clock at the shutter",
+      "in_frame": 0,
+      "out_frame": 912,
+      "shots": [
+        {
+          "id": "s01_01",
+          "stage": "clockext",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "Three nights after the last delivery, the grocery closed early. A brass clock stood against the shutter, although nobody had left it there."
+        },
+        {
+          "id": "s01_02",
+          "stage": "clockshop",
+          "speaker": "R",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "Raju, look at this. It has no winding key. And the hands are moving backwards."
+        },
+        {
+          "id": "s01_03",
+          "stage": "clockshop",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "There is a name scratched into the brass. Rampal Gupta. That is the man from the old mansion."
+        },
+        {
+          "id": "s01_04",
+          "stage": "clocktable",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "The minute hand stopped at two seventeen. From somewhere inside the clock came three soft knocks."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "A voice without a call",
+      "in_frame": 912,
+      "out_frame": 1776,
+      "shots": [
+        {
+          "id": "s02_01",
+          "stage": "clockshop",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "Ram reached for the telephone, but the receiver was already making a sound. It was not a telephone ring."
+        },
+        {
+          "id": "s02_02",
+          "stage": "clockshop",
+          "speaker": "R",
+          "emotion": "terrified",
+          "gesture": "receiver",
+          "camera": "medium close",
+          "dialogue": "Hello? Who is there? If this is another order, the shop is closed."
+        },
+        {
+          "id": "s02_03",
+          "stage": "clockphone",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "Bring the clock to the old gate before the last stroke. Do not wind it, and do not sell it."
+        },
+        {
+          "id": "s02_04",
+          "stage": "clockshop",
+          "speaker": "R",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "He hung up. Raju, I am not sending you alone this time. We need Raghunath."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The watchman's memory",
+      "in_frame": 1776,
+      "out_frame": 2736,
+      "shots": [
+        {
+          "id": "s03_01",
+          "stage": "clockoutside",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "Raghunath arrived on his bicycle. When he saw the clock, he stepped back into the road."
+        },
+        {
+          "id": "s03_02",
+          "stage": "clockoutside",
+          "speaker": "W",
+          "emotion": "terrified",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "I remember it. Years ago, the night watch at the mansion used this clock to count the hours."
+        },
+        {
+          "id": "s03_03",
+          "stage": "clockoutside",
+          "speaker": "R",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "Why would it turn up here? We never bought a clock from that house."
+        },
+        {
+          "id": "s03_04",
+          "stage": "clockoutside",
+          "speaker": "W",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "The hands stopped the night the gate was locked. Someone was still waiting to be let out."
+        },
+        {
+          "id": "s03_05",
+          "stage": "clockoutside",
+          "speaker": "J",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "Then we should find out who is waiting. We can take it back together."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "A promise at the shop",
+      "in_frame": 2736,
+      "out_frame": 3696,
+      "shots": [
+        {
+          "id": "s04_01",
+          "stage": "clockshop",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "Ram put a lamp beside the clock. For once, he did not ask what the journey would pay."
+        },
+        {
+          "id": "s04_02",
+          "stage": "clockshop",
+          "speaker": "R",
+          "emotion": "earnest",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "Raju, take the truck. I will come with you as far as the gate. No money is worth another frightened night."
+        },
+        {
+          "id": "s04_03",
+          "stage": "clockshop",
+          "speaker": "W",
+          "emotion": "urgent",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "Remember what the voice said. Do not move the hands. And keep the clock where you can see it."
+        },
+        {
+          "id": "s04_04",
+          "stage": "clockshop",
+          "speaker": "J",
+          "emotion": "earnest",
+          "gesture": "carry",
+          "camera": "medium two-shot",
+          "dialogue": "We will leave it at the gate, and come straight home. I promise."
+        },
+        {
+          "id": "s04_05",
+          "stage": "clocktable",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "As they lifted it, the second hand began to move. It was counting down, not up."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The road that repeats",
+      "in_frame": 3696,
+      "out_frame": 4704,
+      "shots": [
+        {
+          "id": "s05_01",
+          "stage": "clockroad",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "drive",
+          "camera": "medium two-shot",
+          "dialogue": "The pickup passed a crooked tree, then a broken milestone. A few minutes later the same tree appeared again."
+        },
+        {
+          "id": "s05_02",
+          "stage": "cab",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "drive",
+          "camera": "medium close",
+          "dialogue": "That is the same bend. I have been driving straight. How can we be back here?"
+        },
+        {
+          "id": "s05_03",
+          "stage": "clocktable",
+          "speaker": "N",
+          "emotion": "terrified",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "The clock showed two seventeen again. In its glass, the reflection of a gate replaced the reflection of the dashboard."
+        },
+        {
+          "id": "s05_04",
+          "stage": "cab",
+          "speaker": "J",
+          "emotion": "urgent",
+          "gesture": "drive",
+          "camera": "medium two-shot",
+          "dialogue": "I am going to stop. We must be missing a turn, or something is making us miss it."
+        },
+        {
+          "id": "s05_05",
+          "stage": "clockroad",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "He slowed down. This time, a narrow track appeared between the trees, where the road had been empty."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The old gate",
+      "in_frame": 4704,
+      "out_frame": 5616,
+      "shots": [
+        {
+          "id": "s06_01",
+          "stage": "clockgate",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "The truck stopped under the old entrance. The iron bars were closed, but a chain lay loose in the dust."
+        },
+        {
+          "id": "s06_02",
+          "stage": "clockgate",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "torch",
+          "camera": "medium close",
+          "dialogue": "Ram, hold the light. I can see a mark on the pillar. It looks like the mark on the clock."
+        },
+        {
+          "id": "s06_03",
+          "stage": "clockgate",
+          "speaker": "R",
+          "emotion": "worried",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "There is a number carved here. Two seventeen. This cannot be an ordinary clock."
+        },
+        {
+          "id": "s06_04",
+          "stage": "clockgate",
+          "speaker": "N",
+          "emotion": "terrified",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "A bell sounded beyond the trees. The gate swung open by itself, just wide enough for them to enter."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "The missing minute",
+      "in_frame": 5616,
+      "out_frame": 6624,
+      "shots": [
+        {
+          "id": "s07_01",
+          "stage": "clockhall",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "In the courtyard stood an empty stone pedestal. Its round impression matched the base of the clock perfectly."
+        },
+        {
+          "id": "s07_02",
+          "stage": "clockhall",
+          "speaker": "R",
+          "emotion": "urgent",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "Put it there, Raju. Then we can leave. I can hear the bell again."
+        },
+        {
+          "id": "s07_03",
+          "stage": "clockhall",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "carry",
+          "camera": "medium close",
+          "dialogue": "The clock is warm. Look, there is a folded paper caught underneath the base."
+        },
+        {
+          "id": "s07_04",
+          "stage": "clockpaper",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "The paper bore a single instruction in faded ink. Give back the minute that was taken."
+        },
+        {
+          "id": "s07_05",
+          "stage": "clockhall",
+          "speaker": "R",
+          "emotion": "terrified",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "How can anyone give back a minute? We need to know what happened here."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The keeper of the gate",
+      "in_frame": 6624,
+      "out_frame": 7632,
+      "shots": [
+        {
+          "id": "s08_01",
+          "stage": "clockghost",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "A figure stepped out from the veranda. The stranger wore the same expression Raju remembered from his first visit."
+        },
+        {
+          "id": "s08_02",
+          "stage": "clockghost",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "The clock belonged to the keeper. On his final night, he was locked outside while he was fetching medicine."
+        },
+        {
+          "id": "s08_03",
+          "stage": "clockghost",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "He never came home? Is that why the hands keep returning to the same time?"
+        },
+        {
+          "id": "s08_04",
+          "stage": "clockghost",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "point",
+          "camera": "medium two-shot",
+          "dialogue": "He waited for the door to open. One minute was all he asked for. The house has been waiting for that minute ever since."
+        },
+        {
+          "id": "s08_05",
+          "stage": "clockghost",
+          "speaker": "R",
+          "emotion": "earnest",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "Tell us what to do. This time, nobody is being left outside."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "One minute of silence",
+      "in_frame": 7632,
+      "out_frame": 8592,
+      "shots": [
+        {
+          "id": "s09_01",
+          "stage": "clockghost",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "point",
+          "camera": "medium two-shot",
+          "dialogue": "Open the gate completely. Set the clock on the pedestal, and wait without speaking until the next minute arrives."
+        },
+        {
+          "id": "s09_02",
+          "stage": "clockhall",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "Raju set it down. Ram pulled the heavy gate open. The wind fell silent, and even the insects stopped."
+        },
+        {
+          "id": "s09_03",
+          "stage": "clocktable",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "The hand trembled on the edge of the next mark. For the first time, it moved forward."
+        },
+        {
+          "id": "s09_04",
+          "stage": "clockgate",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "A warm light crossed the entrance and vanished down the road. The chain dropped gently to the ground."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "The road home",
+      "in_frame": 8592,
+      "out_frame": 9456,
+      "shots": [
+        {
+          "id": "s10_01",
+          "stage": "clockroad",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "The pickup returned to the main road. The crooked tree passed once, then disappeared behind them."
+        },
+        {
+          "id": "s10_02",
+          "stage": "cab",
+          "speaker": "J",
+          "emotion": "earnest",
+          "gesture": "drive",
+          "camera": "medium close",
+          "dialogue": "We did it. The clock is gone. The road is finally taking us home."
+        },
+        {
+          "id": "s10_03",
+          "stage": "clocktable",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "At the shop, Raghunath heard a little bell. The old wall clock began ticking after years of sticking."
+        },
+        {
+          "id": "s10_04",
+          "stage": "clockshop",
+          "speaker": "W",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "That is a sound I had almost forgotten. Come home, boys. The night is nearly over."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "The unpaid debt",
+      "in_frame": 9456,
+      "out_frame": 10416,
+      "shots": [
+        {
+          "id": "s11_01",
+          "stage": "clockshop",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "When they returned, a small envelope was waiting on the counter. There was no money inside it."
+        },
+        {
+          "id": "s11_02",
+          "stage": "clockpaper",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "letter",
+          "camera": "medium close",
+          "dialogue": "It says, thank you for leaving the gate open. The keeper is home now. There is a date, but no signature."
+        },
+        {
+          "id": "s11_03",
+          "stage": "clockshop",
+          "speaker": "W",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "The keeper was my father. I was a child when he disappeared. I never knew why he failed to return."
+        },
+        {
+          "id": "s11_04",
+          "stage": "clockshop",
+          "speaker": "R",
+          "emotion": "earnest",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "Then keep this letter. You should have had it long ago. And I owe you a cup of tea."
+        },
+        {
+          "id": "s11_05",
+          "stage": "clockpaper",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "Raghunath folded the paper and held it close. Outside, the first birds began to call."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "The final tick",
+      "in_frame": 10416,
+      "out_frame": 11376,
+      "shots": [
+        {
+          "id": "s12_01",
+          "stage": "clockext",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "By morning the shutter opened again. Ram had taken the old sign down and put a fresh notice in the window."
+        },
+        {
+          "id": "s12_02",
+          "stage": "clockshop",
+          "speaker": "R",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "No midnight deliveries. Not even for double the money. We have had enough of that."
+        },
+        {
+          "id": "s12_03",
+          "stage": "clockshop",
+          "speaker": "J",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "Good. I would rather spend the night at home. But what happened to the brass clock?"
+        },
+        {
+          "id": "s12_04",
+          "stage": "clockshop",
+          "speaker": "W",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "Let it rest where it belongs. Some things are not ours to keep."
+        },
+        {
+          "id": "s12_05",
+          "stage": "clocktable",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "At two seventeen the following night, the shop clock rang once. And for the first time in years, the hand moved on."
+        }
+      ]
+    }
+  ],
+  "episode": 3
+}

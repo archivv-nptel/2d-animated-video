@@ -66,38 +66,52 @@ def marker(key,tag,offset=0,gain=.42,pan=0):
     cues.append(dict(frame=round(t*FPS),effect=tag,gain=gain,pan=pan))
 def add(key,*events):
     for x in events:marker(key,*x)
-add("s02_01",("landline",-.55,.48,-.26),("landline",2.4,.30,-.26))
-add("s02_02",("pickup",-.42,.51,-.2))
-add("s03_01",("hangup",-.45,.55,.14))
-add("s03_02",("vibrate",-.3,.47,.37),("ringtone",.2,.46,.37))
-add("s04_01",("ignite",-.55,.5,-.6),("gravel",1.4,.45,-.28))
-add("s04_03",("tailgate",-.4,.34,.12))
-add("s04_07",("ignite",.4,.36,.26),("gravel",2.4,.35,.51))
-add("s05_01",("shutter",-.45,.37,-.2),("bell",1.6,.42,.58),("chain",2.1,.29,.52))
-add("s05_04",("coin",.1,.50,-.1),("coin",.34,.38,-.05),("match",1.3,.22,-.1))
-add("s05_13",("riser",-.65,.47,.05))
-add("s05_14",("sting",-.44,.55),("match",.21,.27,-.20))
-add("s07_06",("sting",-.3,.38))
-add("s08_02",("foot",-.2,.34,-.34),("foot",.45,.27,-.28))
-add("s08_03",("foot",.05,.31,-.2),("foot",.81,.27,-.14),("foot",1.62,.30,-.09))
-add("s08_05",("riser",-.65,.48,.3))
-add("s08_06",("sting",-.3,.37,.30))
-add("s08_08",("gate",.2,.53,.44))
-add("s09_01",("gravel",-.25,.46,-.37))
-start=byid["s09_02"]["start_frame"]+8;stop=byid["s09_04"]["start_frame"]-13
-for i in range(15):
-    frame=round(start+(stop-start)*i/14)
-    cues.append(dict(frame=frame,effect="tin" if i in (12,13) else "thud",gain=.28+(i%3)*.055,pan=.12+.02*(i%5),cargo=i))
-add("s09_04",("paper",-.25,.37,.12))
-add("s09_06",("tailgate",-.30,.64,-.25),("ignite",.3,.43,-.35),("gravel",2.3,.50,-.44))
-add("s10_01",("vibrate",-.35,.52,.1),("ringtone",.30,.34,.1))
-add("s11_01",("screech",.15,.53,-.54),("gravel",1.0,.4,-.4),("foot",2.9,.43),("foot",3.28,.4))
-add("s11_02",("thud",-.3,.36,.12),("paper",.1,.28,.12))
-add("s11_06",("sting",-.34,.68,.02))
-add("s11_08",("paper",.4,.4,.08))
-add("s11_09",("tear",-.5,.61,-.04),("sting",-.14,.62,.0),("paper",.4,.44,-.05))
-add("s11_10",("paper",-.1,.32,.15))
-add("s12_03",("paper",.04,.33,.07))
+if ep.get("episode") == 3:
+    for key, events in {
+        "s01_04": [("thud", .1, .30, 0), ("thud", .5, .28, 0), ("thud", .9, .26, 0)],
+        "s02_02": [("pickup", -.2, .38, -.2)], "s02_03": [("riser", -.4, .30, 0)],
+        "s03_01": [("bell", -.3, .36, .5)], "s04_05": [("sting", .1, .28, 0)],
+        "s05_01": [("ignite", -.3, .25, -.4)], "s05_03": [("riser", -.4, .37, 0)],
+        "s06_01": [("gravel", -.3, .38, -.5)], "s06_04": [("gate", .3, .48, .4)],
+        "s07_03": [("paper", .3, .32, 0)], "s08_01": [("foot", .2, .26, .4), ("foot", .7, .26, .3)],
+        "s09_02": [("gate", .4, .38, .3)], "s09_03": [("coin", 2.0, .16, 0)],
+        "s09_04": [("chain", 1.0, .30, .3)], "s10_03": [("bell", .7, .25, 0)],
+        "s11_01": [("paper", .4, .34, 0)], "s12_05": [("bell", 1.3, .24, 0)],
+    }.items():
+        add(key, *events)
+else:
+    add("s02_01",("landline",-.55,.48,-.26),("landline",2.4,.30,-.26))
+    add("s02_02",("pickup",-.42,.51,-.2))
+    add("s03_01",("hangup",-.45,.55,.14))
+    add("s03_02",("vibrate",-.3,.47,.37),("ringtone",.2,.46,.37))
+    add("s04_01",("ignite",-.55,.5,-.6),("gravel",1.4,.45,-.28))
+    add("s04_03",("tailgate",-.4,.34,.12))
+    add("s04_07",("ignite",.4,.36,.26),("gravel",2.4,.35,.51))
+    add("s05_01",("shutter",-.45,.37,-.2),("bell",1.6,.42,.58),("chain",2.1,.29,.52))
+    add("s05_04",("coin",.1,.50,-.1),("coin",.34,.38,-.05),("match",1.3,.22,-.1))
+    add("s05_13",("riser",-.65,.47,.05))
+    add("s05_14",("sting",-.44,.55),("match",.21,.27,-.20))
+    add("s07_06",("sting",-.3,.38))
+    add("s08_02",("foot",-.2,.34,-.34),("foot",.45,.27,-.28))
+    add("s08_03",("foot",.05,.31,-.2),("foot",.81,.27,-.14),("foot",1.62,.30,-.09))
+    add("s08_05",("riser",-.65,.48,.3))
+    add("s08_06",("sting",-.3,.37,.30))
+    add("s08_08",("gate",.2,.53,.44))
+    add("s09_01",("gravel",-.25,.46,-.37))
+    start=byid["s09_02"]["start_frame"]+8;stop=byid["s09_04"]["start_frame"]-13
+    for i in range(15):
+        frame=round(start+(stop-start)*i/14)
+        cues.append(dict(frame=frame,effect="tin" if i in (12,13) else "thud",gain=.28+(i%3)*.055,pan=.12+.02*(i%5),cargo=i))
+    add("s09_04",("paper",-.25,.37,.12))
+    add("s09_06",("tailgate",-.30,.64,-.25),("ignite",.3,.43,-.35),("gravel",2.3,.50,-.44))
+    add("s10_01",("vibrate",-.35,.52,.1),("ringtone",.30,.34,.1))
+    add("s11_01",("screech",.15,.53,-.54),("gravel",1.0,.4,-.4),("foot",2.9,.43),("foot",3.28,.4))
+    add("s11_02",("thud",-.3,.36,.12),("paper",.1,.28,.12))
+    add("s11_06",("sting",-.34,.68,.02))
+    add("s11_08",("paper",.4,.4,.08))
+    add("s11_09",("tear",-.5,.61,-.04),("sting",-.14,.62,.0),("paper",.4,.44,-.05))
+    add("s11_10",("paper",-.1,.32,.15))
+    add("s12_03",("paper",.04,.33,.07))
 Path("audio/cues.json").write_text(json.dumps(sorted(cues,key=lambda v:v["frame"]),indent=1)+"\n")
 
 def scene_audio(scene):
