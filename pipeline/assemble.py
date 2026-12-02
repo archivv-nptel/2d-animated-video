@@ -15,7 +15,7 @@ def listing(file,paths):
     def quote(path):return "'"+str(path).replace("'","'\\''")+"'"
     file.write_text("ffconcat version 1.0\n"+"".join("file "+quote(p)+"\n" for p in paths))
 def finalize():
-    video=[];audio=[];meta=[";FFMETADATA1","title=The Midnight Deal","comment=English animated short film"]
+    video=[];audio=[];meta=[";FFMETADATA1","title="+ep["title"],"comment=English animated short film"]
     for s in ep["scenes"]:
         tag=f"s{s['id']:02d}";pic=CACHE/"picture"/(tag+".mp4");snd=CACHE/"mix"/(tag+".flac")
         frames=s["out_frame"]-s["in_frame"]

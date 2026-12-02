@@ -105,7 +105,7 @@ def main():
     def font(size):
         try:return ImageFont.truetype("DejaVuSans.ttf",size)
         except OSError:return ImageFont.load_default(size=size)
-    draw.text((14,15),"THE MIDNIGHT DEAL     /     FINAL FRAME AUDIT",font=font(23),fill="#f5ddac")
+    draw.text((14,15),ep["title"].upper()+"     /     FINAL FRAME AUDIT",font=font(23),fill="#f5ddac")
     for i,row in enumerate(stills):
         x=(i%4)*360;y=60+(i//4)*235
         with Image.open(row["image"]) as im:sheet.paste(im.convert("RGB").resize((352,198),Image.Resampling.LANCZOS),(x+4,y))
