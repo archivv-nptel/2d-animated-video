@@ -1,10 +1,15 @@
-name: Render Episode 4 - The Lighthouse That Remembered
+name: Episode 4 - style-matched preview and render
 on:
   workflow_dispatch:
+    inputs:
+      full_render:
+        description: Render all chapters after preview
+        type: boolean
+        default: false
+  pull_request:
+    paths: ['episode-04/**', '.github/workflows/render-episode-4.yml']
   push:
     branches: [main]
-    paths: ['episode-04/**', '.github/workflows/render-episode-4.yml']
-  pull_request:
     paths: ['episode-04/**', '.github/workflows/render-episode-4.yml']
 permissions:
   contents: read
@@ -14,133 +19,171 @@ concurrency:
 defaults:
   run:
     working-directory: episode-04
+env:
+  MIDNIGHT_TOOLS: .render
+  OPENBLAS_NUM_THREADS: '1'
 jobs:
-  voices:
+  visual-preview:
+    name: Fast visual review (no model download)
     runs-on: ubuntu-24.04
-    timeout-minutes: 35
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            episode-04
+          sparse-checkout: episode-04
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: episode-04/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          command -v ffmpeg >/dev/null && test -f /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg fonts-dejavu-core)
+          npm ci --no-audit --no-fund
+          python -m compileall -q pipeline
+          node --check pipeline/stage.mjs
+          python pipeline/rigs.py
+          python pipeline/scenery.py
+          node pipeline/raster.mjs
+          for rig in assets/rigs/*/*.obone; do node_modules/.bin/openbone validate "$rig"; done
+          python pipeline/visual_timing.py
+          node pipeline/quick-preview.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode-04-style-preview
+          path: episode-04/preview/
+          if-no-files-found: error
+          retention-days: 14
+  prepare:
+    name: Real Onyx dialogue and Rhubarb lips
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: episode-04
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
           cache: pip
-          cache-dependency-path: episode-04/requirements.txt
+          cache-dependency-path: episode-04/requirements*.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: episode-04/package-lock.json
       - uses: actions/cache@v4
         with:
-          path: episode-04/.models
-          key: kokoro-onyx-v1.1-linux
-      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg espeak-ng libsndfile1 fonts-dejavu-core
-      - run: pip install -r requirements.txt
-      - name: Validate source and script
-        run: |
-          python -m compileall -q pipeline
-          python -c "import json; s=json.load(open('story/episode04.json')); assert s['voice']=='am_onyx' and len(s['scenes'])==8 and sum(len(x['shots']) for x in s['scenes'])==32"
-      - run: python pipeline/prepare.py
-      - name: Preview every shot before full rendering
-        run: |
-          PYTHONPATH=pipeline python - <<'PY'
-          import json
-          from pathlib import Path
-          from art import frame
-          s=json.loads(Path('prepared/timing.json').read_text())
-          out=Path('preview');out.mkdir(exist_ok=True)
-          for scene in s['scenes']:
-              for shot in scene['shots']:
-                  im=frame(scene,shot,(shot['start']+shot['end'])//2)
-                  assert im.size==(960,540)
-                  im.save(out/(shot['id']+'.jpg'))
-          PY
+          path: |
+            episode-04/.render/models
+            episode-04/.render/downloads
+          key: episode04-original-engine-kokoro-${{ hashFiles('episode-04/bootstrap.py') }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core espeak-ng libsndfile1
+      - run: python bootstrap.py
+      - run: |
+          .render/venv/bin/python pipeline/voice.py all
+          .render/venv/bin/python pipeline/rigs.py
+          .render/venv/bin/python pipeline/scenery.py
+          node pipeline/raster.mjs
+          .render/venv/bin/python pipeline/sound.py cues
+          .render/venv/bin/python pipeline/exposure.py
       - uses: actions/upload-artifact@v4
         with:
-          name: episode-04-shot-previews
-          path: episode-04/preview/
-          retention-days: 14
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: episode-04-prepared-voices
-          path: episode-04/prepared/
+          name: episode-04-prepared-original-engine
+          path: |
+            episode-04/assets/
+            episode-04/audio/
+            episode-04/lip_sync/
           retention-days: 2
           if-no-files-found: error
-  pictures:
-    needs: voices
+      - name: Render a real voiced sample (chapter one)
+        run: |
+          node pipeline/render.mjs 1
+          .render/venv/bin/python -c "import sys;sys.path.insert(0,'pipeline');import sound;sound.scene_audio(sound.ep['scenes'][0])"
+          mkdir -p voiced-preview
+          ffmpeg -v error -y -i .render/picture/s01.mp4 -i .render/mix/s01.flac -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart voiced-preview/episode-04-voiced-preview.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: episode-04-voiced-preview
+          path: episode-04/voiced-preview/
+          retention-days: 14
+          if-no-files-found: error
+  picture:
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.full_render)
+    needs: [visual-preview, prepare]
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     strategy:
       fail-fast: false
       max-parallel: 4
       matrix:
-        include:
-          - group: 1
-            scenes: '1 5'
-          - group: 2
-            scenes: '2 6'
-          - group: 3
-            scenes: '3 7'
-          - group: 4
-            scenes: '4 8'
+        group: [1, 2, 3, 4]
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            episode-04
+          sparse-checkout: episode-04
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: '3.12'
-      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg libsndfile1 fonts-dejavu-core
-      - run: pip install Pillow==11.3.0 numpy==2.2.6 soundfile==0.13.1
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: episode-04/package-lock.json
       - uses: actions/download-artifact@v4
         with:
-          name: episode-04-prepared-voices
-          path: episode-04/prepared
-      - name: Render assigned chapters
-        run: python pipeline/render.py ${{ matrix.scenes }}
+          name: episode-04-prepared-original-engine
+          path: episode-04
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+          npm ci --no-audit --no-fund
+          node pipeline/render.mjs ${{ matrix.group }}
+          node pipeline/render.mjs $((${{ matrix.group }}+4))
+          mkdir -p reels
+          cp .render/picture/s[0-9][0-9].mp4 reels/
       - uses: actions/upload-artifact@v4
         with:
           name: episode-04-reels-${{ matrix.group }}
-          path: |
-            episode-04/reels/*.mp4
-            episode-04/reels/*.flac
-          compression-level: 0
+          path: episode-04/reels/
           retention-days: 2
+          compression-level: 0
           if-no-files-found: error
   master:
-    needs: pictures
+    needs: picture
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            episode-04
+          sparse-checkout: episode-04
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
-      - run: pip install Pillow==11.3.0
       - uses: actions/download-artifact@v4
         with:
-          name: episode-04-prepared-voices
-          path: episode-04/prepared
+          name: episode-04-prepared-original-engine
+          path: episode-04
       - uses: actions/download-artifact@v4
         with:
           pattern: episode-04-reels-*
-          path: episode-04/reels
+          path: episode-04/.render/picture
           merge-multiple: true
-      - run: python pipeline/master.py
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg libsndfile1 fonts-dejavu-core
+          pip install -r requirements-render.txt
+          python pipeline/sound.py mix
+          python pipeline/assemble.py
+          python pipeline/qa.py
       - uses: actions/upload-artifact@v4
         id: video
         with:
           name: episode-04-lighthouse-1080p
           path: episode-04/output/episode_04_the_lighthouse_1080p.mp4
-          compression-level: 0
           retention-days: 14
+          compression-level: 0
           if-no-files-found: error
       - uses: actions/upload-artifact@v4
         with:
@@ -148,9 +191,4 @@ jobs:
           path: episode-04/qa/
           retention-days: 14
           if-no-files-found: error
-      - name: Movie download
-        env:
-          VIDEO_URL: ${{ steps.video.outputs.artifact-url }}
-        run: |
-          echo "[Download Episode 4 (MP4 ZIP)]($VIDEO_URL)" >> "$GITHUB_STEP_SUMMARY"
-          cat qa/report.json >> "$GITHUB_STEP_SUMMARY"
+      - run: echo "[Download Episode 4](${{ steps.video.outputs.artifact-url }})" >> "$GITHUB_STEP_SUMMARY"

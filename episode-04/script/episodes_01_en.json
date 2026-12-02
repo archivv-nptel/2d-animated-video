@@ -1,0 +1,395 @@
+{
+  "title": "The Lighthouse That Remembered",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "sample_rate": 48000,
+  "cast": {
+    "N": {
+      "name": "Narrator",
+      "voice": "am_onyx",
+      "speed": 0.94,
+      "lang": "en-us"
+    },
+    "J": {
+      "name": "Milo Vale",
+      "voice": "am_onyx",
+      "speed": 1.04,
+      "lang": "en-us"
+    },
+    "W": {
+      "name": "Ivo Flint",
+      "voice": "am_onyx",
+      "speed": 0.9,
+      "lang": "en-us"
+    },
+    "G": {
+      "name": "The Echo",
+      "voice": "am_onyx",
+      "speed": 0.84,
+      "lang": "en-us"
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "A signal in the fog",
+      "location": "harbor",
+      "in_frame": 0,
+      "out_frame": 888,
+      "shots": [
+        {
+          "id": "s01_01",
+          "speaker": "N",
+          "dialogue": "On the northern coast, the lighthouse had been dark for thirty years. Then one evening, a light began to turn. Not toward the sea, but toward the town.",
+          "stage": "harbor",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        },
+        {
+          "id": "s01_02",
+          "speaker": "J",
+          "dialogue": "Ivo, look at the tower. Three short flashes, then one long one. That is a distress signal.",
+          "stage": "harbor",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "medium close"
+        },
+        {
+          "id": "s01_03",
+          "speaker": "W",
+          "dialogue": "The power cable was cut before you were born. Nobody should be able to send a signal from there.",
+          "stage": "harbor",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot"
+        },
+        {
+          "id": "s01_04",
+          "speaker": "N",
+          "dialogue": "Milo took his lantern. The old fisherman took a coil of rope. Together they followed the light.",
+          "stage": "harbor",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The drowned road",
+      "location": "causeway",
+      "in_frame": 888,
+      "out_frame": 1776,
+      "shots": [
+        {
+          "id": "s02_01",
+          "speaker": "N",
+          "dialogue": "A narrow stone causeway appeared at low tide. The waves struck its sides, but the footsteps ahead of them made no splash.",
+          "stage": "causeway",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        },
+        {
+          "id": "s02_02",
+          "speaker": "J",
+          "dialogue": "Someone has been walking here. The footprints are dry, even where the water just passed.",
+          "stage": "causeway",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "medium close"
+        },
+        {
+          "id": "s02_03",
+          "speaker": "W",
+          "dialogue": "Keep your lantern high. And whatever you hear, do not follow a voice into the sea.",
+          "stage": "causeway",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot"
+        },
+        {
+          "id": "s02_04",
+          "speaker": "G",
+          "dialogue": "The light is late. Please hurry. The light is late.",
+          "stage": "causeway",
+          "emotion": "calm",
+          "gesture": "head",
+          "camera": "medium two-shot"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Room of lost names",
+      "location": "entry",
+      "in_frame": 1776,
+      "out_frame": 2712,
+      "shots": [
+        {
+          "id": "s03_01",
+          "speaker": "N",
+          "dialogue": "Inside the tower, a wall of brass nameplates reflected the lantern. Every plate was dated the same winter night.",
+          "stage": "entry",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        },
+        {
+          "id": "s03_02",
+          "speaker": "J",
+          "dialogue": "These are the names of the crew of the North Star. My grandfather told me that ship never reached the harbor.",
+          "stage": "entry",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "medium close"
+        },
+        {
+          "id": "s03_03",
+          "speaker": "W",
+          "dialogue": "I was on the rescue boat. We searched until morning. We never found the ship.",
+          "stage": "entry",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot"
+        },
+        {
+          "id": "s03_04",
+          "speaker": "N",
+          "dialogue": "At the end of the wall was a fresh nameplate. It bore Ivo's name, and the date was tonight.",
+          "stage": "entry",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The radio with no wire",
+      "location": "radio",
+      "in_frame": 2712,
+      "out_frame": 3720,
+      "shots": [
+        {
+          "id": "s04_01",
+          "speaker": "N",
+          "dialogue": "The radio room smelled of salt and wet iron. A receiver crackled on a desk, though its cable ended in a broken plug.",
+          "stage": "radio",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        },
+        {
+          "id": "s04_02",
+          "speaker": "G",
+          "dialogue": "Lighthouse, this is the North Star. We cannot see the harbor. Are you still there?",
+          "stage": "radio",
+          "emotion": "calm",
+          "gesture": "point",
+          "camera": "medium close"
+        },
+        {
+          "id": "s04_03",
+          "speaker": "J",
+          "dialogue": "They think it is still that night. Ivo, can we answer them?",
+          "stage": "radio",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot"
+        },
+        {
+          "id": "s04_04",
+          "speaker": "W",
+          "dialogue": "I remember this voice. I heard the call thirty years ago. I was too afraid to tell anyone the truth.",
+          "stage": "radio",
+          "emotion": "earnest",
+          "gesture": "head",
+          "camera": "medium two-shot"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The missing lens",
+      "location": "stairs",
+      "in_frame": 3720,
+      "out_frame": 4728,
+      "shots": [
+        {
+          "id": "s05_01",
+          "speaker": "N",
+          "dialogue": "The stairs wound upward through the tower. On each landing, a shadow of a ship passed behind the windows.",
+          "stage": "stairs",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        },
+        {
+          "id": "s05_02",
+          "speaker": "W",
+          "dialogue": "The lens cracked during the storm. I carried the spare away to sell it. When the ship called, I had nothing to light.",
+          "stage": "stairs",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "medium close"
+        },
+        {
+          "id": "s05_03",
+          "speaker": "J",
+          "dialogue": "You cannot change what happened. But you can help them find the way now. Where is the spare lens?",
+          "stage": "stairs",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot"
+        },
+        {
+          "id": "s05_04",
+          "speaker": "W",
+          "dialogue": "Hidden in the storeroom. I never sold it. I was too ashamed to touch it again.",
+          "stage": "stairs",
+          "emotion": "earnest",
+          "gesture": "head",
+          "camera": "medium two-shot"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "A light for the lost",
+      "location": "lantern",
+      "in_frame": 4728,
+      "out_frame": 5640,
+      "shots": [
+        {
+          "id": "s06_01",
+          "speaker": "N",
+          "dialogue": "They carried the lens to the top of the tower. Milo slid the glass into its iron frame, and Ivo turned the old handle.",
+          "stage": "lantern",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        },
+        {
+          "id": "s06_02",
+          "speaker": "J",
+          "dialogue": "The mirror is turning. Point the beam toward the harbor, not the cliffs.",
+          "stage": "lantern",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "medium close"
+        },
+        {
+          "id": "s06_03",
+          "speaker": "W",
+          "dialogue": "North Star, follow the light. This time I will keep it burning until you are home.",
+          "stage": "lantern",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot"
+        },
+        {
+          "id": "s06_04",
+          "speaker": "G",
+          "dialogue": "We see you, lighthouse. Thank you. We can see the harbor.",
+          "stage": "lantern",
+          "emotion": "calm",
+          "gesture": "head",
+          "camera": "medium two-shot"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "The last crossing",
+      "location": "sea",
+      "in_frame": 5640,
+      "out_frame": 6648,
+      "shots": [
+        {
+          "id": "s07_01",
+          "speaker": "N",
+          "dialogue": "A ship of pale light emerged from the fog. Its sails were torn, but the crew stood calmly along the deck.",
+          "stage": "sea",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        },
+        {
+          "id": "s07_02",
+          "speaker": "W",
+          "dialogue": "I am sorry. I should have been here. I should never have let the light go out.",
+          "stage": "sea",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "medium close"
+        },
+        {
+          "id": "s07_03",
+          "speaker": "G",
+          "dialogue": "You cannot bring back our years. But you have brought us home. Let the light guide the living now.",
+          "stage": "sea",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium two-shot"
+        },
+        {
+          "id": "s07_04",
+          "speaker": "N",
+          "dialogue": "The ship sailed through the harbor mouth and dissolved into a thousand golden sparks. On the wall below, Ivo's name disappeared.",
+          "stage": "sea",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The keeper at dawn",
+      "location": "dawn",
+      "in_frame": 6648,
+      "out_frame": 7560,
+      "shots": [
+        {
+          "id": "s08_01",
+          "speaker": "N",
+          "dialogue": "At sunrise, the town found the tower shining again. The old fisherman had stayed to oil the gears and clean the glass.",
+          "stage": "dawn",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        },
+        {
+          "id": "s08_02",
+          "speaker": "J",
+          "dialogue": "Will you keep the lighthouse open, Ivo?",
+          "stage": "dawn",
+          "emotion": "calm",
+          "gesture": "point",
+          "camera": "medium close"
+        },
+        {
+          "id": "s08_03",
+          "speaker": "W",
+          "dialogue": "Every night. And if a ship calls for help, I will answer.",
+          "stage": "dawn",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium two-shot"
+        },
+        {
+          "id": "s08_04",
+          "speaker": "N",
+          "dialogue": "From that day, no sailor lost the way home. But on the anniversary of the storm, the radio still whispered a quiet thank you.",
+          "stage": "dawn",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "wide"
+        }
+      ]
+    }
+  ]
+}
