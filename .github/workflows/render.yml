@@ -54,6 +54,7 @@ jobs:
         with:
           path: .render/host-packages
           key: host-ubuntu-24.04-${{ runner.arch }}-${{ steps.runner_image.outputs.version }}-${{ hashFiles('pipeline/ci-host.sh') }}
+          restore-keys: host-ubuntu-24.04-${{ runner.arch }}-${{ steps.runner_image.outputs.version }}-
       - run: bash pipeline/ci-host.sh
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:

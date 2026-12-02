@@ -12,7 +12,8 @@ host_ready() {
 
 install_host() {
   local packages=("$cache"/*.deb)
-  if ((${#packages[@]})) && sudo apt-get -qq -y --no-download --no-install-recommends install "${packages[@]}" && host_ready; then
+  if ((${#packages[@]})) && sudo env DEBIAN_FRONTEND=noninteractive dpkg --install "${packages[@]}" && host_ready; then
+    echo "Installed FFmpeg from the shared Ubuntu packages."
     return
   fi
 
