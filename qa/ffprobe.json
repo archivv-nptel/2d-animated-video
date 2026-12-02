@@ -1,0 +1,319 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 1920,
+      "height": 1080,
+      "coded_width": 1920,
+      "coded_height": 1080,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 2,
+      "pix_fmt": "yuv420p",
+      "level": 40,
+      "color_range": "tv",
+      "color_space": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "time_base": "1/24000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 24240000,
+      "duration": "1010.000000",
+      "bit_rate": "1518094",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "24240",
+      "extradata_size": 49,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc61.19.101 libx264"
+      }
+    },
+    {
+      "index": 1,
+      "codec_name": "aac",
+      "codec_long_name": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "codec_type": "audio",
+      "codec_tag_string": "mp4a",
+      "codec_tag": "0x6134706d",
+      "sample_fmt": "fltp",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo",
+      "bits_per_sample": 0,
+      "initial_padding": 0,
+      "id": "0x2",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/48000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 48480000,
+      "duration": "1010.000000",
+      "bit_rate": "193148",
+      "nb_frames": "47345",
+      "extradata_size": 5,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "eng",
+        "handler_name": "SoundHandler",
+        "vendor_id": "[0][0][0][0]"
+      }
+    },
+    {
+      "index": 2,
+      "codec_name": "bin_data",
+      "codec_long_name": "binary data",
+      "codec_type": "data",
+      "codec_tag_string": "text",
+      "codec_tag": "0x74786574",
+      "id": "0x3",
+      "r_frame_rate": "0/0",
+      "avg_frame_rate": "0/0",
+      "time_base": "1/1000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 1010000,
+      "duration": "1010.000000",
+      "bit_rate": "2",
+      "nb_frames": "12",
+      "extradata_size": 63,
+      "disposition": {
+        "default": 0,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "eng",
+        "handler_name": "SubtitleHandler"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 0,
+      "time_base": "1/1000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 24000,
+      "end_time": "24.000000",
+      "tags": {
+        "title": "The last light"
+      }
+    },
+    {
+      "id": 1,
+      "time_base": "1/1000",
+      "start": 24000,
+      "start_time": "24.000000",
+      "end": 144000,
+      "end_time": "144.000000",
+      "tags": {
+        "title": "The midnight phone call"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/1000",
+      "start": 144000,
+      "start_time": "144.000000",
+      "end": 215000,
+      "end_time": "215.000000",
+      "tags": {
+        "title": "The boy with the pickup"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/1000",
+      "start": 215000,
+      "start_time": "215.000000",
+      "end": 291000,
+      "end_time": "291.000000",
+      "tags": {
+        "title": "The dispatch"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/1000",
+      "start": 291000,
+      "start_time": "291.000000",
+      "end": 493000,
+      "end_time": "493.000000",
+      "tags": {
+        "title": "A match for two rupees"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/1000",
+      "start": 493000,
+      "start_time": "493.000000",
+      "end": 520000,
+      "end_time": "520.000000",
+      "tags": {
+        "title": "The jungle road"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/1000",
+      "start": 520000,
+      "start_time": "520.000000",
+      "end": 590000,
+      "end_time": "590.000000",
+      "tags": {
+        "title": "The wrong entrance"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/1000",
+      "start": 590000,
+      "start_time": "590.000000",
+      "end": 686000,
+      "end_time": "686.000000",
+      "tags": {
+        "title": "The man beyond the gate"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/1000",
+      "start": 686000,
+      "start_time": "686.000000",
+      "end": 754000,
+      "end_time": "754.000000",
+      "tags": {
+        "title": "The haveli"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/1000",
+      "start": 754000,
+      "start_time": "754.000000",
+      "end": 797000,
+      "end_time": "797.000000",
+      "tags": {
+        "title": "A voice on the main road"
+      }
+    },
+    {
+      "id": 10,
+      "time_base": "1/1000",
+      "start": 797000,
+      "start_time": "797.000000",
+      "end": 921000,
+      "end_time": "921.000000",
+      "tags": {
+        "title": "Two bundles"
+      }
+    },
+    {
+      "id": 11,
+      "time_base": "1/1000",
+      "start": 921000,
+      "start_time": "921.000000",
+      "end": 1010000,
+      "end_time": "1010.000000",
+      "tags": {
+        "title": "The red letter"
+      }
+    }
+  ],
+  "format": {
+    "filename": "output/the_midnight_deal_en_1080p.mp4",
+    "nb_streams": 3,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long_name": "QuickTime / MOV",
+    "start_time": "0.000000",
+    "duration": "1010.000000",
+    "size": "216693471",
+    "bit_rate": "1716383",
+    "probe_score": 100,
+    "tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomiso2avc1mp41",
+      "title": "The Midnight Deal",
+      "encoder": "Lavf61.7.103",
+      "comment": "English animated short film"
+    }
+  }
+}

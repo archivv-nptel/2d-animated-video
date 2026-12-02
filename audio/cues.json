@@ -1,0 +1,401 @@
+[
+ {
+  "frame": 577,
+  "effect": "landline",
+  "gain": 0.48,
+  "pan": -0.26
+ },
+ {
+  "frame": 648,
+  "effect": "landline",
+  "gain": 0.3,
+  "pan": -0.26
+ },
+ {
+  "frame": 940,
+  "effect": "pickup",
+  "gain": 0.51,
+  "pan": -0.2
+ },
+ {
+  "frame": 3459,
+  "effect": "hangup",
+  "gain": 0.55,
+  "pan": 0.14
+ },
+ {
+  "frame": 3732,
+  "effect": "vibrate",
+  "gain": 0.47,
+  "pan": 0.37
+ },
+ {
+  "frame": 3744,
+  "effect": "ringtone",
+  "gain": 0.46,
+  "pan": 0.37
+ },
+ {
+  "frame": 5161,
+  "effect": "ignite",
+  "gain": 0.5,
+  "pan": -0.6
+ },
+ {
+  "frame": 5208,
+  "effect": "gravel",
+  "gain": 0.45,
+  "pan": -0.28
+ },
+ {
+  "frame": 5757,
+  "effect": "tailgate",
+  "gain": 0.34,
+  "pan": 0.12
+ },
+ {
+  "frame": 6755,
+  "effect": "ignite",
+  "gain": 0.36,
+  "pan": 0.26
+ },
+ {
+  "frame": 6803,
+  "effect": "gravel",
+  "gain": 0.35,
+  "pan": 0.51
+ },
+ {
+  "frame": 6999,
+  "effect": "shutter",
+  "gain": 0.37,
+  "pan": -0.2
+ },
+ {
+  "frame": 7048,
+  "effect": "bell",
+  "gain": 0.42,
+  "pan": 0.58
+ },
+ {
+  "frame": 7060,
+  "effect": "chain",
+  "gain": 0.29,
+  "pan": 0.52
+ },
+ {
+  "frame": 8012,
+  "effect": "coin",
+  "gain": 0.5,
+  "pan": -0.1
+ },
+ {
+  "frame": 8018,
+  "effect": "coin",
+  "gain": 0.38,
+  "pan": -0.05
+ },
+ {
+  "frame": 8041,
+  "effect": "match",
+  "gain": 0.22,
+  "pan": -0.1
+ },
+ {
+  "frame": 10848,
+  "effect": "riser",
+  "gain": 0.47,
+  "pan": 0.05
+ },
+ {
+  "frame": 11218,
+  "effect": "sting",
+  "gain": 0.55,
+  "pan": 0
+ },
+ {
+  "frame": 11234,
+  "effect": "match",
+  "gain": 0.27,
+  "pan": -0.2
+ },
+ {
+  "frame": 13947,
+  "effect": "sting",
+  "gain": 0.38,
+  "pan": 0
+ },
+ {
+  "frame": 14547,
+  "effect": "foot",
+  "gain": 0.34,
+  "pan": -0.34
+ },
+ {
+  "frame": 14563,
+  "effect": "foot",
+  "gain": 0.27,
+  "pan": -0.28
+ },
+ {
+  "frame": 14840,
+  "effect": "foot",
+  "gain": 0.31,
+  "pan": -0.2
+ },
+ {
+  "frame": 14858,
+  "effect": "foot",
+  "gain": 0.27,
+  "pan": -0.14
+ },
+ {
+  "frame": 14878,
+  "effect": "foot",
+  "gain": 0.3,
+  "pan": -0.09
+ },
+ {
+  "frame": 15404,
+  "effect": "riser",
+  "gain": 0.48,
+  "pan": 0.3
+ },
+ {
+  "frame": 15766,
+  "effect": "sting",
+  "gain": 0.37,
+  "pan": 0.3
+ },
+ {
+  "frame": 16281,
+  "effect": "gate",
+  "gain": 0.53,
+  "pan": 0.44
+ },
+ {
+  "frame": 16472,
+  "effect": "gravel",
+  "gain": 0.46,
+  "pan": -0.37
+ },
+ {
+  "frame": 16802,
+  "effect": "thud",
+  "gain": 0.28,
+  "pan": 0.12,
+  "cargo": 0
+ },
+ {
+  "frame": 16845,
+  "effect": "thud",
+  "gain": 0.335,
+  "pan": 0.13999999999999999,
+  "cargo": 1
+ },
+ {
+  "frame": 16888,
+  "effect": "thud",
+  "gain": 0.39,
+  "pan": 0.16,
+  "cargo": 2
+ },
+ {
+  "frame": 16931,
+  "effect": "thud",
+  "gain": 0.28,
+  "pan": 0.18,
+  "cargo": 3
+ },
+ {
+  "frame": 16973,
+  "effect": "thud",
+  "gain": 0.335,
+  "pan": 0.2,
+  "cargo": 4
+ },
+ {
+  "frame": 17016,
+  "effect": "thud",
+  "gain": 0.39,
+  "pan": 0.12,
+  "cargo": 5
+ },
+ {
+  "frame": 17059,
+  "effect": "thud",
+  "gain": 0.28,
+  "pan": 0.13999999999999999,
+  "cargo": 6
+ },
+ {
+  "frame": 17102,
+  "effect": "thud",
+  "gain": 0.335,
+  "pan": 0.16,
+  "cargo": 7
+ },
+ {
+  "frame": 17145,
+  "effect": "thud",
+  "gain": 0.39,
+  "pan": 0.18,
+  "cargo": 8
+ },
+ {
+  "frame": 17188,
+  "effect": "thud",
+  "gain": 0.28,
+  "pan": 0.2,
+  "cargo": 9
+ },
+ {
+  "frame": 17231,
+  "effect": "thud",
+  "gain": 0.335,
+  "pan": 0.12,
+  "cargo": 10
+ },
+ {
+  "frame": 17273,
+  "effect": "thud",
+  "gain": 0.39,
+  "pan": 0.13999999999999999,
+  "cargo": 11
+ },
+ {
+  "frame": 17316,
+  "effect": "tin",
+  "gain": 0.28,
+  "pan": 0.16,
+  "cargo": 12
+ },
+ {
+  "frame": 17359,
+  "effect": "tin",
+  "gain": 0.335,
+  "pan": 0.18,
+  "cargo": 13
+ },
+ {
+  "frame": 17402,
+  "effect": "thud",
+  "gain": 0.39,
+  "pan": 0.2,
+  "cargo": 14
+ },
+ {
+  "frame": 17409,
+  "effect": "paper",
+  "gain": 0.37,
+  "pan": 0.12
+ },
+ {
+  "frame": 17842,
+  "effect": "tailgate",
+  "gain": 0.64,
+  "pan": -0.25
+ },
+ {
+  "frame": 17856,
+  "effect": "ignite",
+  "gain": 0.43,
+  "pan": -0.35
+ },
+ {
+  "frame": 17904,
+  "effect": "gravel",
+  "gain": 0.5,
+  "pan": -0.44
+ },
+ {
+  "frame": 18102,
+  "effect": "vibrate",
+  "gain": 0.52,
+  "pan": 0.1
+ },
+ {
+  "frame": 18117,
+  "effect": "ringtone",
+  "gain": 0.34,
+  "pan": 0.1
+ },
+ {
+  "frame": 19156,
+  "effect": "screech",
+  "gain": 0.53,
+  "pan": -0.54
+ },
+ {
+  "frame": 19176,
+  "effect": "gravel",
+  "gain": 0.4,
+  "pan": -0.4
+ },
+ {
+  "frame": 19222,
+  "effect": "foot",
+  "gain": 0.43,
+  "pan": 0
+ },
+ {
+  "frame": 19231,
+  "effect": "foot",
+  "gain": 0.4,
+  "pan": 0
+ },
+ {
+  "frame": 19488,
+  "effect": "thud",
+  "gain": 0.36,
+  "pan": 0.12
+ },
+ {
+  "frame": 19497,
+  "effect": "paper",
+  "gain": 0.28,
+  "pan": 0.12
+ },
+ {
+  "frame": 20654,
+  "effect": "sting",
+  "gain": 0.68,
+  "pan": 0.02
+ },
+ {
+  "frame": 21289,
+  "effect": "paper",
+  "gain": 0.4,
+  "pan": 0.08
+ },
+ {
+  "frame": 21527,
+  "effect": "tear",
+  "gain": 0.61,
+  "pan": -0.04
+ },
+ {
+  "frame": 21536,
+  "effect": "sting",
+  "gain": 0.62,
+  "pan": 0.0
+ },
+ {
+  "frame": 21549,
+  "effect": "paper",
+  "gain": 0.44,
+  "pan": -0.05
+ },
+ {
+  "frame": 21861,
+  "effect": "paper",
+  "gain": 0.32,
+  "pan": 0.15
+ },
+ {
+  "frame": 22906,
+  "effect": "paper",
+  "gain": 0.33,
+  "pan": 0.07
+ }
+]

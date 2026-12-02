@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "soundFile": "audio/lines/s12_05.wav",
+    "duration": 9.8
+  },
+  "mouthCues": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "value": "X"
+    },
+    {
+      "start": 0.04,
+      "end": 0.09,
+      "value": "C"
+    },
+    {
+      "start": 0.09,
+      "end": 0.21,
+      "value": "B"
+    },
+    {
+      "start": 0.21,
+      "end": 0.42,
+      "value": "C"
+    },
+    {
+      "start": 0.42,
+      "end": 0.49,
+      "value": "B"
+    },
+    {
+      "start": 0.49,
+      "end": 0.57,
+      "value": "A"
+    },
+    {
+      "start": 0.57,
+      "end": 0.84,
+      "value": "D"
+    },
+    {
+      "start": 0.84,
+      "end": 0.92,
+      "value": "C"
+    },
+    {
+      "start": 0.92,
+      "end": 1.02,
+      "value": "A"
+    },
+    {
+      "start": 1.02,
+      "end": 1.29,
+      "value": "B"
+    },
+    {
+      "start": 1.29,
+      "end": 1.43,
+      "value": "C"
+    },
+    {
+      "start": 1.43,
+      "end": 1.5,
+      "value": "F"
+    },
+    {
+      "start": 1.5,
+      "end": 1.64,
+      "value": "B"
+    },
+    {
+      "start": 1.64,
+      "end": 1.85,
+      "value": "C"
+    },
+    {
+      "start": 1.85,
+      "end": 1.93,
+      "value": "A"
+    },
+    {
+      "start": 1.93,
+      "end": 2.08,
+      "value": "B"
+    },
+    {
+      "start": 2.08,
+      "end": 2.22,
+      "value": "E"
+    },
+    {
+      "start": 2.22,
+      "end": 2.3,
+      "value": "A"
+    },
+    {
+      "start": 2.3,
+      "end": 2.59,
+      "value": "C"
+    },
+    {
+      "start": 2.59,
+      "end": 2.8,
+      "value": "B"
+    },
+    {
+      "start": 2.8,
+      "end": 3.22,
+      "value": "X"
+    },
+    {
+      "start": 3.22,
+      "end": 3.31,
+      "value": "C"
+    },
+    {
+      "start": 3.31,
+      "end": 3.52,
+      "value": "B"
+    },
+    {
+      "start": 3.52,
+      "end": 3.66,
+      "value": "C"
+    },
+    {
+      "start": 3.66,
+      "end": 3.73,
+      "value": "B"
+    },
+    {
+      "start": 3.73,
+      "end": 4.01,
+      "value": "C"
+    },
+    {
+      "start": 4.01,
+      "end": 4.29,
+      "value": "E"
+    },
+    {
+      "start": 4.29,
+      "end": 4.5,
+      "value": "F"
+    },
+    {
+      "start": 4.5,
+      "end": 4.57,
+      "value": "C"
+    },
+    {
+      "start": 4.57,
+      "end": 4.78,
+      "value": "E"
+    },
+    {
+      "start": 4.78,
+      "end": 4.85,
+      "value": "F"
+    },
+    {
+      "start": 4.85,
+      "end": 4.98,
+      "value": "A"
+    },
+    {
+      "start": 4.98,
+      "end": 5.49,
+      "value": "X"
+    },
+    {
+      "start": 5.49,
+      "end": 5.9,
+      "value": "B"
+    },
+    {
+      "start": 5.9,
+      "end": 5.97,
+      "value": "C"
+    },
+    {
+      "start": 5.97,
+      "end": 6.05,
+      "value": "A"
+    },
+    {
+      "start": 6.05,
+      "end": 6.12,
+      "value": "D"
+    },
+    {
+      "start": 6.12,
+      "end": 6.25,
+      "value": "B"
+    },
+    {
+      "start": 6.25,
+      "end": 6.39,
+      "value": "F"
+    },
+    {
+      "start": 6.39,
+      "end": 6.6,
+      "value": "C"
+    },
+    {
+      "start": 6.6,
+      "end": 6.81,
+      "value": "B"
+    },
+    {
+      "start": 6.81,
+      "end": 6.88,
+      "value": "E"
+    },
+    {
+      "start": 6.88,
+      "end": 7.02,
+      "value": "F"
+    },
+    {
+      "start": 7.02,
+      "end": 7.09,
+      "value": "B"
+    },
+    {
+      "start": 7.09,
+      "end": 7.37,
+      "value": "C"
+    },
+    {
+      "start": 7.37,
+      "end": 7.51,
+      "value": "B"
+    },
+    {
+      "start": 7.51,
+      "end": 7.65,
+      "value": "C"
+    },
+    {
+      "start": 7.65,
+      "end": 7.79,
+      "value": "B"
+    },
+    {
+      "start": 7.79,
+      "end": 7.93,
+      "value": "C"
+    },
+    {
+      "start": 7.93,
+      "end": 8.0,
+      "value": "E"
+    },
+    {
+      "start": 8.0,
+      "end": 8.14,
+      "value": "C"
+    },
+    {
+      "start": 8.14,
+      "end": 8.21,
+      "value": "B"
+    },
+    {
+      "start": 8.21,
+      "end": 8.29,
+      "value": "A"
+    },
+    {
+      "start": 8.29,
+      "end": 8.35,
+      "value": "B"
+    },
+    {
+      "start": 8.35,
+      "end": 8.41,
+      "value": "G"
+    },
+    {
+      "start": 8.41,
+      "end": 8.55,
+      "value": "E"
+    },
+    {
+      "start": 8.55,
+      "end": 8.69,
+      "value": "C"
+    },
+    {
+      "start": 8.69,
+      "end": 8.76,
+      "value": "B"
+    },
+    {
+      "start": 8.76,
+      "end": 8.97,
+      "value": "C"
+    },
+    {
+      "start": 8.97,
+      "end": 9.8,
+      "value": "X"
+    }
+  ]
+}

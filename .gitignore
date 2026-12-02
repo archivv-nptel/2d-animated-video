@@ -1,0 +1,7 @@
+.tools/
+.render/
+node_modules/
+__pycache__/
+*.pyc
+*.partial.mp4
+output/the_midnight_deal_en_1080p.mp4

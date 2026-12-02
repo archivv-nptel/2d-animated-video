@@ -1,0 +1,2291 @@
+{
+ "format": "openbone",
+ "version": 1,
+ "name": "Raghunath",
+ "width": 320,
+ "height": 445,
+ "originX": 146,
+ "originY": 411,
+ "background": "#9a9990",
+ "fps": 24,
+ "images": [
+  {
+   "id": "farThigh-base",
+   "name": "farThigh-base",
+   "src": "parts/farThigh-base.png",
+   "width": 120,
+   "height": 315
+  },
+  {
+   "id": "farShin-base",
+   "name": "farShin-base",
+   "src": "parts/farShin-base.png",
+   "width": 102,
+   "height": 303
+  },
+  {
+   "id": "farFoot-base",
+   "name": "farFoot-base",
+   "src": "parts/farFoot-base.png",
+   "width": 150,
+   "height": 90
+  },
+  {
+   "id": "nearThigh-base",
+   "name": "nearThigh-base",
+   "src": "parts/nearThigh-base.png",
+   "width": 120,
+   "height": 315
+  },
+  {
+   "id": "nearShin-base",
+   "name": "nearShin-base",
+   "src": "parts/nearShin-base.png",
+   "width": 102,
+   "height": 303
+  },
+  {
+   "id": "nearFoot-base",
+   "name": "nearFoot-base",
+   "src": "parts/nearFoot-base.png",
+   "width": 150,
+   "height": 90
+  },
+  {
+   "id": "farArm-base",
+   "name": "farArm-base",
+   "src": "parts/farArm-base.png",
+   "width": 126,
+   "height": 240
+  },
+  {
+   "id": "farFore-base",
+   "name": "farFore-base",
+   "src": "parts/farFore-base.png",
+   "width": 105,
+   "height": 222
+  },
+  {
+   "id": "farHand-idle",
+   "name": "farHand-idle",
+   "src": "parts/farHand-idle.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-open",
+   "name": "farHand-open",
+   "src": "parts/farHand-open.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-point",
+   "name": "farHand-point",
+   "src": "parts/farHand-point.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-phone",
+   "name": "farHand-phone",
+   "src": "parts/farHand-phone.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-receiver",
+   "name": "farHand-receiver",
+   "src": "parts/farHand-receiver.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-cash",
+   "name": "farHand-cash",
+   "src": "parts/farHand-cash.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-torch",
+   "name": "farHand-torch",
+   "src": "parts/farHand-torch.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-letter",
+   "name": "farHand-letter",
+   "src": "parts/farHand-letter.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-write",
+   "name": "farHand-write",
+   "src": "parts/farHand-write.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "farHand-grip",
+   "name": "farHand-grip",
+   "src": "parts/farHand-grip.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "coat-front",
+   "name": "coat-front",
+   "src": "parts/coat-front.png",
+   "width": 312,
+   "height": 540
+  },
+  {
+   "id": "coat-back",
+   "name": "coat-back",
+   "src": "parts/coat-back.png",
+   "width": 312,
+   "height": 540
+  },
+  {
+   "id": "face-three",
+   "name": "face-three",
+   "src": "parts/face-three.png",
+   "width": 360,
+   "height": 387
+  },
+  {
+   "id": "face-front",
+   "name": "face-front",
+   "src": "parts/face-front.png",
+   "width": 360,
+   "height": 387
+  },
+  {
+   "id": "face-back",
+   "name": "face-back",
+   "src": "parts/face-back.png",
+   "width": 360,
+   "height": 387
+  },
+  {
+   "id": "eyes-three-open",
+   "name": "eyes-three-open",
+   "src": "parts/eyes-three-open.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-three-half",
+   "name": "eyes-three-half",
+   "src": "parts/eyes-three-half.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-three-closed",
+   "name": "eyes-three-closed",
+   "src": "parts/eyes-three-closed.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-three-wide",
+   "name": "eyes-three-wide",
+   "src": "parts/eyes-three-wide.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-three-angry",
+   "name": "eyes-three-angry",
+   "src": "parts/eyes-three-angry.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-front-open",
+   "name": "eyes-front-open",
+   "src": "parts/eyes-front-open.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-front-half",
+   "name": "eyes-front-half",
+   "src": "parts/eyes-front-half.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-front-closed",
+   "name": "eyes-front-closed",
+   "src": "parts/eyes-front-closed.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-front-wide",
+   "name": "eyes-front-wide",
+   "src": "parts/eyes-front-wide.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "eyes-front-angry",
+   "name": "eyes-front-angry",
+   "src": "parts/eyes-front-angry.png",
+   "width": 246,
+   "height": 114
+  },
+  {
+   "id": "brows-front-neutral",
+   "name": "brows-front-neutral",
+   "src": "parts/brows-front-neutral.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-front-angry",
+   "name": "brows-front-angry",
+   "src": "parts/brows-front-angry.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-front-worried",
+   "name": "brows-front-worried",
+   "src": "parts/brows-front-worried.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-front-greedy",
+   "name": "brows-front-greedy",
+   "src": "parts/brows-front-greedy.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-front-terrified",
+   "name": "brows-front-terrified",
+   "src": "parts/brows-front-terrified.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-three-neutral",
+   "name": "brows-three-neutral",
+   "src": "parts/brows-three-neutral.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-three-angry",
+   "name": "brows-three-angry",
+   "src": "parts/brows-three-angry.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-three-worried",
+   "name": "brows-three-worried",
+   "src": "parts/brows-three-worried.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-three-greedy",
+   "name": "brows-three-greedy",
+   "src": "parts/brows-three-greedy.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "brows-three-terrified",
+   "name": "brows-three-terrified",
+   "src": "parts/brows-three-terrified.png",
+   "width": 261,
+   "height": 102
+  },
+  {
+   "id": "mouth-front-A",
+   "name": "mouth-front-A",
+   "src": "parts/mouth-front-A.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-front-B",
+   "name": "mouth-front-B",
+   "src": "parts/mouth-front-B.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-front-C",
+   "name": "mouth-front-C",
+   "src": "parts/mouth-front-C.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-front-D",
+   "name": "mouth-front-D",
+   "src": "parts/mouth-front-D.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-front-E",
+   "name": "mouth-front-E",
+   "src": "parts/mouth-front-E.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-front-F",
+   "name": "mouth-front-F",
+   "src": "parts/mouth-front-F.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-front-G",
+   "name": "mouth-front-G",
+   "src": "parts/mouth-front-G.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-front-H",
+   "name": "mouth-front-H",
+   "src": "parts/mouth-front-H.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-front-X",
+   "name": "mouth-front-X",
+   "src": "parts/mouth-front-X.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-A",
+   "name": "mouth-three-A",
+   "src": "parts/mouth-three-A.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-B",
+   "name": "mouth-three-B",
+   "src": "parts/mouth-three-B.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-C",
+   "name": "mouth-three-C",
+   "src": "parts/mouth-three-C.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-D",
+   "name": "mouth-three-D",
+   "src": "parts/mouth-three-D.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-E",
+   "name": "mouth-three-E",
+   "src": "parts/mouth-three-E.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-F",
+   "name": "mouth-three-F",
+   "src": "parts/mouth-three-F.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-G",
+   "name": "mouth-three-G",
+   "src": "parts/mouth-three-G.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-H",
+   "name": "mouth-three-H",
+   "src": "parts/mouth-three-H.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "mouth-three-X",
+   "name": "mouth-three-X",
+   "src": "parts/mouth-three-X.png",
+   "width": 174,
+   "height": 117
+  },
+  {
+   "id": "nearArm-base",
+   "name": "nearArm-base",
+   "src": "parts/nearArm-base.png",
+   "width": 126,
+   "height": 240
+  },
+  {
+   "id": "nearFore-base",
+   "name": "nearFore-base",
+   "src": "parts/nearFore-base.png",
+   "width": 105,
+   "height": 222
+  },
+  {
+   "id": "nearHand-idle",
+   "name": "nearHand-idle",
+   "src": "parts/nearHand-idle.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-open",
+   "name": "nearHand-open",
+   "src": "parts/nearHand-open.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-point",
+   "name": "nearHand-point",
+   "src": "parts/nearHand-point.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-phone",
+   "name": "nearHand-phone",
+   "src": "parts/nearHand-phone.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-receiver",
+   "name": "nearHand-receiver",
+   "src": "parts/nearHand-receiver.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-cash",
+   "name": "nearHand-cash",
+   "src": "parts/nearHand-cash.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-torch",
+   "name": "nearHand-torch",
+   "src": "parts/nearHand-torch.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-letter",
+   "name": "nearHand-letter",
+   "src": "parts/nearHand-letter.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-write",
+   "name": "nearHand-write",
+   "src": "parts/nearHand-write.png",
+   "width": 264,
+   "height": 249
+  },
+  {
+   "id": "nearHand-grip",
+   "name": "nearHand-grip",
+   "src": "parts/nearHand-grip.png",
+   "width": 264,
+   "height": 249
+  }
+ ],
+ "skeleton": {
+  "bones": [
+   {
+    "id": "root",
+    "name": "root",
+    "parent": null,
+    "length": 0,
+    "x": 0,
+    "y": 0,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "hips",
+    "name": "hips",
+    "parent": "root",
+    "length": 0,
+    "x": 0,
+    "y": 178,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "torso",
+    "name": "torso",
+    "parent": "hips",
+    "length": 0,
+    "x": 0,
+    "y": 0,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "head",
+    "name": "head",
+    "parent": "torso",
+    "length": 0,
+    "x": 0,
+    "y": 112,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "farThigh",
+    "name": "farThigh",
+    "parent": "hips",
+    "length": 78,
+    "x": 20,
+    "y": 0,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "farShin",
+    "name": "farShin",
+    "parent": "farThigh",
+    "length": 82,
+    "x": 0,
+    "y": -78,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "farFoot",
+    "name": "farFoot",
+    "parent": "farShin",
+    "length": 0,
+    "x": 0,
+    "y": -82,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "farArm",
+    "name": "farArm",
+    "parent": "torso",
+    "length": 57,
+    "x": 31,
+    "y": 96,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "farFore",
+    "name": "farFore",
+    "parent": "farArm",
+    "length": 52,
+    "x": 0,
+    "y": -57,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "farHand",
+    "name": "farHand",
+    "parent": "farFore",
+    "length": 0,
+    "x": 0,
+    "y": -52,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "nearThigh",
+    "name": "nearThigh",
+    "parent": "hips",
+    "length": 78,
+    "x": -24,
+    "y": 0,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "nearShin",
+    "name": "nearShin",
+    "parent": "nearThigh",
+    "length": 82,
+    "x": 0,
+    "y": -78,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "nearFoot",
+    "name": "nearFoot",
+    "parent": "nearShin",
+    "length": 0,
+    "x": 0,
+    "y": -82,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "nearArm",
+    "name": "nearArm",
+    "parent": "torso",
+    "length": 57,
+    "x": -36,
+    "y": 96,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "nearFore",
+    "name": "nearFore",
+    "parent": "nearArm",
+    "length": 52,
+    "x": 0,
+    "y": -57,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   },
+   {
+    "id": "nearHand",
+    "name": "nearHand",
+    "parent": "nearFore",
+    "length": 0,
+    "x": 0,
+    "y": -52,
+    "rotation": 0,
+    "scaleX": 1,
+    "scaleY": 1,
+    "shearX": 0,
+    "shearY": 0,
+    "inherit": "normal"
+   }
+  ],
+  "slots": [
+   {
+    "id": "farThigh",
+    "name": "farThigh",
+    "bone": "farThigh",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "farShin",
+    "name": "farShin",
+    "bone": "farShin",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "farFoot",
+    "name": "farFoot",
+    "bone": "farFoot",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "nearThigh",
+    "name": "nearThigh",
+    "bone": "nearThigh",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "nearShin",
+    "name": "nearShin",
+    "bone": "nearShin",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "nearFoot",
+    "name": "nearFoot",
+    "bone": "nearFoot",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "farArm",
+    "name": "farArm",
+    "bone": "farArm",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "farFore",
+    "name": "farFore",
+    "bone": "farFore",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "farHand",
+    "name": "farHand",
+    "bone": "farHand",
+    "color": "#ffffff",
+    "attachment": "idle",
+    "blend": "normal"
+   },
+   {
+    "id": "coat",
+    "name": "coat",
+    "bone": "torso",
+    "color": "#ffffff",
+    "attachment": "front",
+    "blend": "normal"
+   },
+   {
+    "id": "face",
+    "name": "face",
+    "bone": "head",
+    "color": "#ffffff",
+    "attachment": "three",
+    "blend": "normal"
+   },
+   {
+    "id": "eyes",
+    "name": "eyes",
+    "bone": "head",
+    "color": "#ffffff",
+    "attachment": "three-open",
+    "blend": "normal"
+   },
+   {
+    "id": "brows",
+    "name": "brows",
+    "bone": "head",
+    "color": "#ffffff",
+    "attachment": "three-neutral",
+    "blend": "normal"
+   },
+   {
+    "id": "mouth",
+    "name": "mouth",
+    "bone": "head",
+    "color": "#ffffff",
+    "attachment": "three-X",
+    "blend": "normal"
+   },
+   {
+    "id": "nearArm",
+    "name": "nearArm",
+    "bone": "nearArm",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "nearFore",
+    "name": "nearFore",
+    "bone": "nearFore",
+    "color": "#ffffff",
+    "attachment": "base",
+    "blend": "normal"
+   },
+   {
+    "id": "nearHand",
+    "name": "nearHand",
+    "bone": "nearHand",
+    "color": "#ffffff",
+    "attachment": "idle",
+    "blend": "normal"
+   }
+  ],
+  "skins": [
+   {
+    "id": "default",
+    "name": "default",
+    "attachments": {
+     "farThigh": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "farThigh-base",
+       "x": 0.0,
+       "y": -37.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 40,
+       "height": 105,
+       "color": "#ffffff"
+      }
+     },
+     "farShin": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "farShin-base",
+       "x": 0.0,
+       "y": -38.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 34,
+       "height": 101,
+       "color": "#ffffff"
+      }
+     },
+     "farFoot": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "farFoot-base",
+       "x": 9.0,
+       "y": -7.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 50,
+       "height": 30,
+       "color": "#ffffff"
+      }
+     },
+     "nearThigh": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "nearThigh-base",
+       "x": 0.0,
+       "y": -37.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 40,
+       "height": 105,
+       "color": "#ffffff"
+      }
+     },
+     "nearShin": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "nearShin-base",
+       "x": 0.0,
+       "y": -38.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 34,
+       "height": 101,
+       "color": "#ffffff"
+      }
+     },
+     "nearFoot": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "nearFoot-base",
+       "x": 9.0,
+       "y": -7.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 50,
+       "height": 30,
+       "color": "#ffffff"
+      }
+     },
+     "farArm": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "farArm-base",
+       "x": 1.0,
+       "y": -24.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 42,
+       "height": 80,
+       "color": "#ffffff"
+      }
+     },
+     "farFore": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "farFore-base",
+       "x": 0.5,
+       "y": -25.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 35,
+       "height": 74,
+       "color": "#ffffff"
+      }
+     },
+     "farHand": {
+      "idle": {
+       "type": "region",
+       "name": "idle",
+       "image": "farHand-idle",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "open": {
+       "type": "region",
+       "name": "open",
+       "image": "farHand-open",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "point": {
+       "type": "region",
+       "name": "point",
+       "image": "farHand-point",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "phone": {
+       "type": "region",
+       "name": "phone",
+       "image": "farHand-phone",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "receiver": {
+       "type": "region",
+       "name": "receiver",
+       "image": "farHand-receiver",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "cash": {
+       "type": "region",
+       "name": "cash",
+       "image": "farHand-cash",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "torch": {
+       "type": "region",
+       "name": "torch",
+       "image": "farHand-torch",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "letter": {
+       "type": "region",
+       "name": "letter",
+       "image": "farHand-letter",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "write": {
+       "type": "region",
+       "name": "write",
+       "image": "farHand-write",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "grip": {
+       "type": "region",
+       "name": "grip",
+       "image": "farHand-grip",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      }
+     },
+     "coat": {
+      "front": {
+       "type": "region",
+       "name": "front",
+       "image": "coat-front",
+       "x": 0.0,
+       "y": 40.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 104,
+       "height": 180,
+       "color": "#ffffff"
+      },
+      "back": {
+       "type": "region",
+       "name": "back",
+       "image": "coat-back",
+       "x": 0.0,
+       "y": 40.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 104,
+       "height": 180,
+       "color": "#ffffff"
+      }
+     },
+     "face": {
+      "three": {
+       "type": "region",
+       "name": "three",
+       "image": "face-three",
+       "x": 2.0,
+       "y": 43.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 120,
+       "height": 129,
+       "color": "#ffffff"
+      },
+      "front": {
+       "type": "region",
+       "name": "front",
+       "image": "face-front",
+       "x": 2.0,
+       "y": 43.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 120,
+       "height": 129,
+       "color": "#ffffff"
+      },
+      "back": {
+       "type": "region",
+       "name": "back",
+       "image": "face-back",
+       "x": 2.0,
+       "y": 43.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 120,
+       "height": 129,
+       "color": "#ffffff"
+      }
+     },
+     "eyes": {
+      "three-open": {
+       "type": "region",
+       "name": "three-open",
+       "image": "eyes-three-open",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "three-half": {
+       "type": "region",
+       "name": "three-half",
+       "image": "eyes-three-half",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "three-closed": {
+       "type": "region",
+       "name": "three-closed",
+       "image": "eyes-three-closed",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "three-wide": {
+       "type": "region",
+       "name": "three-wide",
+       "image": "eyes-three-wide",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "three-angry": {
+       "type": "region",
+       "name": "three-angry",
+       "image": "eyes-three-angry",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "front-open": {
+       "type": "region",
+       "name": "front-open",
+       "image": "eyes-front-open",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "front-half": {
+       "type": "region",
+       "name": "front-half",
+       "image": "eyes-front-half",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "front-closed": {
+       "type": "region",
+       "name": "front-closed",
+       "image": "eyes-front-closed",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "front-wide": {
+       "type": "region",
+       "name": "front-wide",
+       "image": "eyes-front-wide",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      },
+      "front-angry": {
+       "type": "region",
+       "name": "front-angry",
+       "image": "eyes-front-angry",
+       "x": 4.0,
+       "y": 52.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 82,
+       "height": 38,
+       "color": "#ffffff"
+      }
+     },
+     "brows": {
+      "front-neutral": {
+       "type": "region",
+       "name": "front-neutral",
+       "image": "brows-front-neutral",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "front-angry": {
+       "type": "region",
+       "name": "front-angry",
+       "image": "brows-front-angry",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "front-worried": {
+       "type": "region",
+       "name": "front-worried",
+       "image": "brows-front-worried",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "front-greedy": {
+       "type": "region",
+       "name": "front-greedy",
+       "image": "brows-front-greedy",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "front-terrified": {
+       "type": "region",
+       "name": "front-terrified",
+       "image": "brows-front-terrified",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "three-neutral": {
+       "type": "region",
+       "name": "three-neutral",
+       "image": "brows-three-neutral",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "three-angry": {
+       "type": "region",
+       "name": "three-angry",
+       "image": "brows-three-angry",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "three-worried": {
+       "type": "region",
+       "name": "three-worried",
+       "image": "brows-three-worried",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "three-greedy": {
+       "type": "region",
+       "name": "three-greedy",
+       "image": "brows-three-greedy",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      },
+      "three-terrified": {
+       "type": "region",
+       "name": "three-terrified",
+       "image": "brows-three-terrified",
+       "x": 3.5,
+       "y": 65.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 87,
+       "height": 34,
+       "color": "#ffffff"
+      }
+     },
+     "mouth": {
+      "front-A": {
+       "type": "region",
+       "name": "front-A",
+       "image": "mouth-front-A",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "front-B": {
+       "type": "region",
+       "name": "front-B",
+       "image": "mouth-front-B",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "front-C": {
+       "type": "region",
+       "name": "front-C",
+       "image": "mouth-front-C",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "front-D": {
+       "type": "region",
+       "name": "front-D",
+       "image": "mouth-front-D",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "front-E": {
+       "type": "region",
+       "name": "front-E",
+       "image": "mouth-front-E",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "front-F": {
+       "type": "region",
+       "name": "front-F",
+       "image": "mouth-front-F",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "front-G": {
+       "type": "region",
+       "name": "front-G",
+       "image": "mouth-front-G",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "front-H": {
+       "type": "region",
+       "name": "front-H",
+       "image": "mouth-front-H",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "front-X": {
+       "type": "region",
+       "name": "front-X",
+       "image": "mouth-front-X",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-A": {
+       "type": "region",
+       "name": "three-A",
+       "image": "mouth-three-A",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-B": {
+       "type": "region",
+       "name": "three-B",
+       "image": "mouth-three-B",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-C": {
+       "type": "region",
+       "name": "three-C",
+       "image": "mouth-three-C",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-D": {
+       "type": "region",
+       "name": "three-D",
+       "image": "mouth-three-D",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-E": {
+       "type": "region",
+       "name": "three-E",
+       "image": "mouth-three-E",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-F": {
+       "type": "region",
+       "name": "three-F",
+       "image": "mouth-three-F",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-G": {
+       "type": "region",
+       "name": "three-G",
+       "image": "mouth-three-G",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-H": {
+       "type": "region",
+       "name": "three-H",
+       "image": "mouth-three-H",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      },
+      "three-X": {
+       "type": "region",
+       "name": "three-X",
+       "image": "mouth-three-X",
+       "x": 9.0,
+       "y": 20.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 58,
+       "height": 39,
+       "color": "#ffffff"
+      }
+     },
+     "nearArm": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "nearArm-base",
+       "x": 1.0,
+       "y": -24.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 42,
+       "height": 80,
+       "color": "#ffffff"
+      }
+     },
+     "nearFore": {
+      "base": {
+       "type": "region",
+       "name": "base",
+       "image": "nearFore-base",
+       "x": 0.5,
+       "y": -25.0,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 35,
+       "height": 74,
+       "color": "#ffffff"
+      }
+     },
+     "nearHand": {
+      "idle": {
+       "type": "region",
+       "name": "idle",
+       "image": "nearHand-idle",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "open": {
+       "type": "region",
+       "name": "open",
+       "image": "nearHand-open",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "point": {
+       "type": "region",
+       "name": "point",
+       "image": "nearHand-point",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "phone": {
+       "type": "region",
+       "name": "phone",
+       "image": "nearHand-phone",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "receiver": {
+       "type": "region",
+       "name": "receiver",
+       "image": "nearHand-receiver",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "cash": {
+       "type": "region",
+       "name": "cash",
+       "image": "nearHand-cash",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "torch": {
+       "type": "region",
+       "name": "torch",
+       "image": "nearHand-torch",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "letter": {
+       "type": "region",
+       "name": "letter",
+       "image": "nearHand-letter",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "write": {
+       "type": "region",
+       "name": "write",
+       "image": "nearHand-write",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      },
+      "grip": {
+       "type": "region",
+       "name": "grip",
+       "image": "nearHand-grip",
+       "x": 8.0,
+       "y": -4.5,
+       "rotation": 0,
+       "scaleX": 1,
+       "scaleY": 1,
+       "width": 88,
+       "height": 83,
+       "color": "#ffffff"
+      }
+     }
+    }
+   }
+  ],
+  "ik": [],
+  "transform": [],
+  "path": [],
+  "physics": []
+ },
+ "events": [],
+ "animations": [
+  {
+   "id": "idle",
+   "name": "idle",
+   "events": [],
+   "duration": 3.2,
+   "timelines": [
+    {
+     "target": "bone",
+     "id": "torso",
+     "property": "y",
+     "keys": [
+      {
+       "time": 0,
+       "value": 0,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1.6,
+       "value": 1.9,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 3.2,
+       "value": 0,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "target": "bone",
+     "id": "head",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": -1,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1.6,
+       "value": 1,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 3.2,
+       "value": -1,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "name": "walk",
+   "events": [],
+   "duration": 1,
+   "timelines": [
+    {
+     "target": "bone",
+     "id": "nearThigh",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": 21,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 0.5,
+       "value": -21,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1,
+       "value": 21,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "target": "bone",
+     "id": "nearShin",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": -8,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 0.5,
+       "value": -21,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1,
+       "value": -8,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "target": "bone",
+     "id": "farThigh",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": -21,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 0.5,
+       "value": 21,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1,
+       "value": -21,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "target": "bone",
+     "id": "farShin",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": -8,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 0.5,
+       "value": -21,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1,
+       "value": -8,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pedal",
+   "name": "pedal",
+   "events": [],
+   "duration": 1,
+   "timelines": [
+    {
+     "target": "bone",
+     "id": "nearThigh",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": 38,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 0.5,
+       "value": -38,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1,
+       "value": 38,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "target": "bone",
+     "id": "nearShin",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": -8,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 0.5,
+       "value": -38,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1,
+       "value": -8,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "target": "bone",
+     "id": "farThigh",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": -38,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 0.5,
+       "value": 38,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1,
+       "value": -38,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    },
+    {
+     "target": "bone",
+     "id": "farShin",
+     "property": "rotation",
+     "keys": [
+      {
+       "time": 0,
+       "value": -8,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 0.5,
+       "value": -38,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      },
+      {
+       "time": 1,
+       "value": -8,
+       "curve": [
+        0.42,
+        0,
+        0.58,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "stateMachines": [],
+ "scripts": [],
+ "audio": {
+  "master": 1,
+  "muted": false,
+  "assets": [],
+  "buses": [],
+  "sounds": []
+ }
+}

@@ -1,0 +1,893 @@
+{
+  "title": "The Midnight Deal",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "sample_rate": 48000,
+  "cast": {
+    "N": {
+      "name": "Narrator",
+      "voice": "bm_george",
+      "speed": 0.95,
+      "lang": "en-gb"
+    },
+    "R": {
+      "name": "Ram Bharose",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "lang": "en-us"
+    },
+    "J": {
+      "name": "Raju",
+      "voice": "am_puck",
+      "speed": 0.98,
+      "lang": "en-us"
+    },
+    "W": {
+      "name": "Raghunath",
+      "voice": "bm_daniel",
+      "speed": 0.94,
+      "lang": "en-gb"
+    },
+    "G": {
+      "name": "Rampal Gupta / Stranger",
+      "voice": "am_onyx",
+      "speed": 0.9,
+      "lang": "en-us"
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "The last light",
+      "in_frame": 0,
+      "out_frame": 576,
+      "shots": [
+        {
+          "id": "s01_01",
+          "stage": "ext",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "slow push",
+          "dialogue": "At half past one, the only light on the edge of town hung outside Gupta Grocery Store. The shutter was halfway down. The young man behind it was still counting."
+        },
+        {
+          "id": "s01_02",
+          "stage": "ledger",
+          "speaker": "R",
+          "emotion": "tired",
+          "gesture": "write",
+          "camera": "overhead insert",
+          "dialogue": "Six tins of mustard oil. Three sold on credit. There's always a little less in the drawer than there is on the page."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The midnight phone call",
+      "in_frame": 576,
+      "out_frame": 3456,
+      "shots": [
+        {
+          "id": "s02_01",
+          "stage": "landline",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "insert to medium",
+          "dialogue": "Ram Bharose had just ruled a red line under the day's sales when the telephone rang. At twenty-five, he already had his father's habit of answering a ringing phone like it owed him money."
+        },
+        {
+          "id": "s02_02",
+          "stage": "phone",
+          "speaker": "R",
+          "emotion": "angry",
+          "gesture": "receiver",
+          "camera": "reverse close",
+          "dialogue": "We're closed until eight in the morning. If you've run out of salt, I promise your breakfast will keep."
+        },
+        {
+          "id": "s02_03",
+          "stage": "phone",
+          "speaker": "G",
+          "emotion": "urgent",
+          "gesture": "receiver",
+          "camera": "medium two-shot",
+          "dialogue": "Please don't hang up. My name is Rampal Gupta. I'm calling from Kala Kankar. My daughter is getting married at sunrise. The truck bringing our wedding provisions has broken down in the city."
+        },
+        {
+          "id": "s02_04",
+          "stage": "phone",
+          "speaker": "R",
+          "emotion": "tired",
+          "gesture": "receiver",
+          "camera": "medium close",
+          "dialogue": "Kala Kankar? That's fifteen kilometers of jungle. Have you looked outside? Even the dogs have found somewhere warm to sleep."
+        },
+        {
+          "id": "s02_05",
+          "stage": "phone",
+          "speaker": "G",
+          "emotion": "urgent",
+          "gesture": "receiver",
+          "camera": "reverse close",
+          "dialogue": "The cooks have lit the fires. All they have to put on them is water. I need ten sacks of flour, twenty kilos of pure ghee, sugar, and the spices for the vegetables."
+        },
+        {
+          "id": "s02_06",
+          "stage": "phone",
+          "speaker": "R",
+          "emotion": "angry",
+          "gesture": "receiver",
+          "camera": "medium two-shot",
+          "dialogue": "And who exactly is going to carry all that on his head? My driver went home hours ago. Call the truck man and wake him up instead."
+        },
+        {
+          "id": "s02_07",
+          "stage": "phone",
+          "speaker": "G",
+          "emotion": "worried",
+          "gesture": "receiver",
+          "camera": "medium close",
+          "dialogue": "The wedding party will arrive hungry after an all-night journey. If my guests leave without eating, what will my daughter remember of her wedding? Name a price that makes the journey worth it."
+        },
+        {
+          "id": "s02_08",
+          "stage": "cashdream",
+          "speaker": "G",
+          "emotion": "urgent",
+          "gesture": "receiver",
+          "camera": "thought insert",
+          "dialogue": "I'll pay twice the full price for every item. And five thousand rupees in cash for the delivery alone. The money is here in my hand."
+        },
+        {
+          "id": "s02_09",
+          "stage": "phone",
+          "speaker": "R",
+          "emotion": "greedy",
+          "gesture": "receiver",
+          "camera": "medium two-shot",
+          "dialogue": "Double the bill, and the five thousand on top? All right, I'll find somebody. Give me the house number."
+        },
+        {
+          "id": "s02_10",
+          "stage": "phone",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "receiver",
+          "camera": "medium close",
+          "dialogue": "Send him straight to Purana Muhana, the old village entrance. I'll be waiting there. Ask him to bring everything you put on that bill."
+        },
+        {
+          "id": "s02_11",
+          "stage": "ledger",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "write",
+          "camera": "overhead insert",
+          "dialogue": "The line went quiet. On the page below his neat red line, Ram wrote another total. This time he liked the number very much."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The boy with the pickup",
+      "in_frame": 3456,
+      "out_frame": 5160,
+      "shots": [
+        {
+          "id": "s03_01",
+          "stage": "rajudream",
+          "speaker": "N",
+          "emotion": "worried",
+          "gesture": "still",
+          "camera": "thought insert",
+          "dialogue": "Ram knew just whom to wake. Raju was twenty and already knew which chemist would give him one more day to pay for his mother's medicine."
+        },
+        {
+          "id": "s03_02",
+          "stage": "bedroom",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "sleep",
+          "camera": "reverse close",
+          "dialogue": "Across town, a phone danced on a wooden stool. Raju pulled the blanket over his ear. It danced right to the edge, and he caught it before it fell."
+        },
+        {
+          "id": "s03_03",
+          "stage": "bedroom",
+          "speaker": "J",
+          "emotion": "tired",
+          "gesture": "smartphone",
+          "camera": "medium two-shot",
+          "dialogue": "It's two in the morning, sir. Is something wrong at the shop? I can hear you. Just a moment, let me get to the window."
+        },
+        {
+          "id": "s03_04",
+          "stage": "mobile",
+          "speaker": "R",
+          "emotion": "brisk",
+          "gesture": "smartphone",
+          "camera": "medium close",
+          "dialogue": "Take your pickup to the shop. A wedding order has to reach Kala Kankar tonight. Five thousand for one trip, and every rupee of that delivery money goes to you."
+        },
+        {
+          "id": "s03_05",
+          "stage": "bedroom",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "smartphone",
+          "camera": "reverse close",
+          "dialogue": "In this fog? You could hold your own hand out and lose sight of it. That's really five thousand, sir? The chemist has Ma's prescription ready."
+        },
+        {
+          "id": "s03_06",
+          "stage": "mobile",
+          "speaker": "R",
+          "emotion": "brisk",
+          "gesture": "smartphone",
+          "camera": "medium two-shot",
+          "dialogue": "Then don't leave it sitting on his shelf another day. I'll have the goods at the shutter. How soon can you be here?"
+        },
+        {
+          "id": "s03_07",
+          "stage": "bedroom",
+          "speaker": "J",
+          "emotion": "earnest",
+          "gesture": "smartphone",
+          "camera": "medium close",
+          "dialogue": "Give me fifteen minutes. If she's awake when I get back, I'll tell her the chemist can stop writing our name in his book."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The dispatch",
+      "in_frame": 5160,
+      "out_frame": 6984,
+      "shots": [
+        {
+          "id": "s04_01",
+          "stage": "truckarrive",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "drive",
+          "camera": "medium close",
+          "dialogue": "Two yellow headlamps appeared where the road ought to be. Raju brought the white pickup in slowly. The sacks waiting under the bulb looked like a row of men with their heads bowed."
+        },
+        {
+          "id": "s04_02",
+          "stage": "cab",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "drive",
+          "camera": "cab close",
+          "dialogue": "Please let the police be somewhere warm tonight. If they make me untie ten flour sacks in the middle of the road, nobody's getting breakfast at sunrise."
+        },
+        {
+          "id": "s04_03",
+          "stage": "dispatch",
+          "speaker": "J",
+          "emotion": "earnest",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "Is that the last tin, sir? The sugar wants to go against the cab. It'll get wet by the tailgate, and I don't want to deliver a single lump."
+        },
+        {
+          "id": "s04_04",
+          "stage": "dispatch",
+          "speaker": "R",
+          "emotion": "brisk",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "Put it where you like. Old village entrance of Kala Kankar. You'll find a man called Rampal Gupta there. Unload, take the cash, and come straight back. Don't stop anywhere."
+        },
+        {
+          "id": "s04_05",
+          "stage": "dispatch",
+          "speaker": "J",
+          "emotion": "earnest",
+          "gesture": "point",
+          "camera": "reverse close",
+          "dialogue": "Purana Muhana. I've driven past the turning, never through it. If there's a crowd for the wedding, I suppose I can't miss the place."
+        },
+        {
+          "id": "s04_06",
+          "stage": "dispatch",
+          "speaker": "R",
+          "emotion": "greedy",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "One bundle for the goods, one for the trip. Keep them separate, and don't come back with a promise written on a scrap of paper."
+        },
+        {
+          "id": "s04_07",
+          "stage": "depart",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "drive",
+          "camera": "medium close",
+          "dialogue": "Raju pulled the rope tight with his teeth. Ram lifted a hand as the pickup moved off. He had forgotten to wish the boy a safe journey."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "A match for two rupees",
+      "in_frame": 6984,
+      "out_frame": 11832,
+      "shots": [
+        {
+          "id": "s05_01",
+          "stage": "bike",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "pedal",
+          "camera": "side tracking",
+          "dialogue": "Ram had his fingers through the shutter handle when a bicycle bell rang behind him. An old black cycle rolled into the light. One pedal squeaked on every turn. The rider put down a boot and waited for the wheel to stop."
+        },
+        {
+          "id": "s05_02",
+          "stage": "watch",
+          "speaker": "W",
+          "emotion": "tired",
+          "gesture": "open",
+          "camera": "reverse close",
+          "dialogue": "Son, before you lock up, would you spare me a matchbox? My fingers have gone so stiff I dropped my last match into the tea I was trying to heat."
+        },
+        {
+          "id": "s05_03",
+          "stage": "watch",
+          "speaker": "R",
+          "emotion": "angry",
+          "gesture": "point",
+          "camera": "medium two-shot",
+          "dialogue": "Is this a charity house? It's half past two! I stand on this floor twelve hours a day, and the moment I try to leave, somebody turns up wanting me to open a drawer again."
+        },
+        {
+          "id": "s05_04",
+          "stage": "match",
+          "speaker": "W",
+          "emotion": "calm",
+          "gesture": "cash",
+          "camera": "close insert",
+          "dialogue": "Here are two rupees. Count them if you like. I asked for a box of matches. You can keep the lecture for someone who can afford the extra charge."
+        },
+        {
+          "id": "s05_05",
+          "stage": "watch",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "reverse close",
+          "dialogue": "The coins landed heads up. Now Ram recognized the grey moustache above the muffler. Raghunath, the government night watchman of Kala Kankar, had dust on his khaki coat and two red crescents under his eyes."
+        },
+        {
+          "id": "s05_06",
+          "stage": "watch",
+          "speaker": "R",
+          "emotion": "tired",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "Raghunath uncle, I didn't recognize you with that scarf up. Here, take the dry box. The ones at the back have gone soft. What are you doing so far from your village?"
+        },
+        {
+          "id": "s05_07",
+          "stage": "watch",
+          "speaker": "W",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "My round. Same as last winter and the winter before. What interests me is your round. Eleven o'clock comes and this whole road knows the sound of your padlock. Did you find buried treasure under the counter?"
+        },
+        {
+          "id": "s05_08",
+          "stage": "watch",
+          "speaker": "R",
+          "emotion": "greedy",
+          "gesture": "open",
+          "camera": "reverse close",
+          "dialogue": "You could call it that. Somebody ordered enough food to empty my shelves. Paid twice what it's worth, with five thousand extra just for carrying it. Some people know when to do business."
+        },
+        {
+          "id": "s05_09",
+          "stage": "watch",
+          "speaker": "W",
+          "emotion": "calm",
+          "gesture": "point",
+          "camera": "medium two-shot",
+          "dialogue": "And some people know when to ask for the money. I saw a pair of tail lights at the bend. Was that your little helper in his father's white pickup?"
+        },
+        {
+          "id": "s05_10",
+          "stage": "watch",
+          "speaker": "R",
+          "emotion": "greedy",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "Raju, yes. He's doing quite nicely out of it too. The man's daughter is getting married and the city truck broke down. When a wedding fire is lit, who stops to bargain over flour?"
+        },
+        {
+          "id": "s05_11",
+          "stage": "watch",
+          "speaker": "W",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "reverse close",
+          "dialogue": "A wedding in my village? My sister would have lent them her brass pots. She lends them to everybody. Whose house did you say is cooking this feast?"
+        },
+        {
+          "id": "s05_12",
+          "stage": "watch",
+          "speaker": "R",
+          "emotion": "greedy",
+          "gesture": "point",
+          "camera": "medium two-shot",
+          "dialogue": "Rampal Gupta's. It was Rampal himself on this very telephone. He sounded like he'd give me the roof off his house if I could put hot bread on the plates by morning."
+        },
+        {
+          "id": "s05_13",
+          "stage": "watchreveal",
+          "speaker": "N",
+          "emotion": "terrified",
+          "gesture": "still",
+          "camera": "push close",
+          "dialogue": "The matchbox slipped halfway out of the watchman's hand. He pressed the little drawer shut with his thumb. His eyes moved from the telephone to the dark road."
+        },
+        {
+          "id": "s05_14",
+          "stage": "watchreveal",
+          "speaker": "W",
+          "emotion": "terrified",
+          "gesture": "point",
+          "camera": "push close",
+          "dialogue": "I've walked Kala Kankar for twenty years. I know which gate catches, which dog bites, and which mother leaves a lamp on for her child. There's only one Rampal Gupta in the whole village."
+        },
+        {
+          "id": "s05_15",
+          "stage": "watchreveal",
+          "speaker": "W",
+          "emotion": "terrified",
+          "gesture": "still",
+          "camera": "push close",
+          "dialogue": "He has one son who studies in the city. I've carried letters from that boy to his father myself. Ram, listen to me carefully. The man has no daughter."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The jungle road",
+      "in_frame": 11832,
+      "out_frame": 12480,
+      "shots": [
+        {
+          "id": "s06_01",
+          "stage": "road",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "drive",
+          "camera": "tracking wide",
+          "dialogue": "Fifteen kilometers away, the moon kept appearing between the trees like a coin rolling past the bars of a drain. The truck's lights reached just far enough to show Raju the next pair of ruts."
+        },
+        {
+          "id": "s06_02",
+          "stage": "cab",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "drive",
+          "camera": "cab close",
+          "dialogue": "One bottle after breakfast, one tablet at night. Keep thinking about that, Raju. That's all this road is. A way to get Ma her medicine."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "The wrong entrance",
+      "in_frame": 12480,
+      "out_frame": 14160,
+      "shots": [
+        {
+          "id": "s07_01",
+          "stage": "watch",
+          "speaker": "R",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "Perhaps he said his son's wedding. I was half asleep. Put that old receiver to your ear sometime. You can hardly tell one word from the next with all that crackling."
+        },
+        {
+          "id": "s07_02",
+          "stage": "watch",
+          "speaker": "W",
+          "emotion": "worried",
+          "gesture": "point",
+          "camera": "reverse close",
+          "dialogue": "Think it through. A son comes home to get married, there's a tent to put up and benches to borrow. Nobody sent invitations. Nobody even asked me to leave the school gate open for the guests."
+        },
+        {
+          "id": "s07_03",
+          "stage": "watch",
+          "speaker": "R",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "They could have arranged it in a hurry. I asked him for a house number, but he said he'd meet the pickup. I didn't see anything strange in that."
+        },
+        {
+          "id": "s07_04",
+          "stage": "watch",
+          "speaker": "W",
+          "emotion": "urgent",
+          "gesture": "point",
+          "camera": "medium close",
+          "dialogue": "Meet it where, exactly? There's the new turning by the water tank, where the buses stop. And there's the road nobody uses anymore. Which one did you give that boy?"
+        },
+        {
+          "id": "s07_05",
+          "stage": "watch",
+          "speaker": "R",
+          "emotion": "terrified",
+          "gesture": "still",
+          "camera": "reverse close",
+          "dialogue": "The old village entrance. Purana Muhana. Those were his very words. He said he'd be waiting there with the cash."
+        },
+        {
+          "id": "s07_06",
+          "stage": "watchreveal",
+          "speaker": "W",
+          "emotion": "terrified",
+          "gesture": "point",
+          "camera": "push close",
+          "dialogue": "You sent Raju alone to that deserted old entrance? Get your phone out. If he's still on the road, tell him to turn around this instant."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The man beyond the gate",
+      "in_frame": 14160,
+      "out_frame": 16464,
+      "shots": [
+        {
+          "id": "s08_01",
+          "stage": "arrival",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "drive",
+          "camera": "medium close",
+          "dialogue": "Half an hour after leaving the shop, Raju found the old entrance. The sign leaned into the weeds. He rolled down the window to listen for drums. All he heard was the tick of his own cooling engine."
+        },
+        {
+          "id": "s08_02",
+          "stage": "search",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "torch",
+          "camera": "reverse close",
+          "dialogue": "Hello? Gupta Grocery Store. I've brought the wedding order. If somebody could show me where to park, I'd be grateful. It's hard to tell the road from the ditch out here."
+        },
+        {
+          "id": "s08_03",
+          "stage": "search",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "torch",
+          "camera": "medium two-shot",
+          "dialogue": "He walked ten paces one way and ten back. His torch picked out a stone post, a thorn branch, the same stone post again. Ten minutes passed. No tent, no cooking fires, not even a barking dog."
+        },
+        {
+          "id": "s08_04",
+          "stage": "search",
+          "speaker": "J",
+          "emotion": "worried",
+          "gesture": "torch",
+          "camera": "medium close",
+          "dialogue": "I'm going home. Whoever wants ten sacks of flour can come and find them at the shop when the sun is up."
+        },
+        {
+          "id": "s08_05",
+          "stage": "silhouette",
+          "speaker": "N",
+          "emotion": "terrified",
+          "gesture": "walk",
+          "camera": "slow push",
+          "dialogue": "He had one foot on the running board when the fog took the shape of a man. First a shoulder, then the long line of a coat. The feet beneath it made almost no sound."
+        },
+        {
+          "id": "s08_06",
+          "stage": "ghost",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "still",
+          "camera": "medium two-shot",
+          "dialogue": "Raju, from Gupta's shop? You're punctual. You'll have to bring the truck a little farther. The veranda is dry, and the things must keep until morning."
+        },
+        {
+          "id": "s08_07",
+          "stage": "ghost",
+          "speaker": "J",
+          "emotion": "terrified",
+          "gesture": "torch",
+          "camera": "medium close",
+          "dialogue": "Are you Rampal Gupta? I can leave everything here if you like. Those gates don't look as if they've been open for years."
+        },
+        {
+          "id": "s08_08",
+          "stage": "gate",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "point",
+          "camera": "tracking wide",
+          "dialogue": "Follow me. Keep your lights on the left pillar when you turn. There's room for you to get back out the way you came."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "The haveli",
+      "in_frame": 16464,
+      "out_frame": 18096,
+      "shots": [
+        {
+          "id": "s09_01",
+          "stage": "veranda",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "The iron gates admitted the pickup with inches to spare. In the headlamps the old haveli showed its cracked plaster, its cobwebs and a long wet stain where a garland should have hung."
+        },
+        {
+          "id": "s09_02",
+          "stage": "unload",
+          "speaker": "J",
+          "emotion": "urgent",
+          "gesture": "carry",
+          "camera": "side wide",
+          "dialogue": "Ten flour sacks. Sugar against the wall. Here are the ghee tins, and the little parcel on top is your spices. Please check the list while I fasten the tailgate."
+        },
+        {
+          "id": "s09_03",
+          "stage": "unload",
+          "speaker": "N",
+          "emotion": "terrified",
+          "gesture": "carry",
+          "camera": "side wide",
+          "dialogue": "One by one the sacks hit stone. The stranger watched without taking his hands out of his coat. When the last tin stopped rocking, two bundles appeared on his open palm."
+        },
+        {
+          "id": "s09_04",
+          "stage": "pay",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "cash",
+          "camera": "medium close",
+          "dialogue": "The thick bundle is your employer's. The other is for the road you traveled tonight. There'll be time enough to count what each of you has earned."
+        },
+        {
+          "id": "s09_05",
+          "stage": "pay",
+          "speaker": "J",
+          "emotion": "terrified",
+          "gesture": "cash",
+          "camera": "reverse close",
+          "dialogue": "Thank you, sir. I'll tell him you paid in full. I can find the gate myself. Please, there's no need to come any closer."
+        },
+        {
+          "id": "s09_06",
+          "stage": "retreat",
+          "speaker": "N",
+          "emotion": "urgent",
+          "gesture": "drive",
+          "camera": "rear wide",
+          "dialogue": "Raju slammed the tailgate. The truck sprang backward through the gate, and the pale face disappeared into the dark rectangle of the veranda."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "A voice on the main road",
+      "in_frame": 18096,
+      "out_frame": 19128,
+      "shots": [
+        {
+          "id": "s10_01",
+          "stage": "callroad",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "drive",
+          "camera": "medium close",
+          "dialogue": "On the main road his phone began to buzz against the dashboard. This time the caller's name on the screen was a comfort. Raju eased the truck onto the shoulder."
+        },
+        {
+          "id": "s10_02",
+          "stage": "mobile",
+          "speaker": "R",
+          "emotion": "urgent",
+          "gesture": "smartphone",
+          "camera": "reverse close",
+          "dialogue": "Raju, are you safe? Say something! Raghunath is here. There is no wedding in Kala Kankar. Who met you? Where did he take you?"
+        },
+        {
+          "id": "s10_03",
+          "stage": "cabcall",
+          "speaker": "J",
+          "emotion": "terrified",
+          "gesture": "smartphone",
+          "camera": "cab close",
+          "dialogue": "A tall man in a muffler. He knew my name. I left the goods on a veranda. I've got the money right here beside me."
+        },
+        {
+          "id": "s10_04",
+          "stage": "mobile",
+          "speaker": "R",
+          "emotion": "urgent",
+          "gesture": "smartphone",
+          "camera": "medium close",
+          "dialogue": "Lock the doors. Floor it and get back to the shop. Don't get out for anybody. I'll keep the light on until I see you."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Two bundles",
+      "in_frame": 19128,
+      "out_frame": 22104,
+      "shots": [
+        {
+          "id": "s11_01",
+          "stage": "return",
+          "speaker": "N",
+          "emotion": "terrified",
+          "gesture": "drive",
+          "camera": "medium close",
+          "dialogue": "The shop clock still showed a quarter to three. Its minute hand had caught on the peeling paper face. Under it, Ram and the watchman heard the tires screech before they saw the truck."
+        },
+        {
+          "id": "s11_02",
+          "stage": "counter",
+          "speaker": "J",
+          "emotion": "urgent",
+          "gesture": "cash",
+          "camera": "reverse close",
+          "dialogue": "There. Two bundles, just as you said. Look at them yourself. He was a strange man and it was a strange house, but he paid. I didn't leave a single sack on the truck."
+        },
+        {
+          "id": "s11_03",
+          "stage": "counter",
+          "speaker": "R",
+          "emotion": "worried",
+          "gesture": "open",
+          "camera": "medium two-shot",
+          "dialogue": "You're sure you saw his face? It could have been somebody's idea of a joke. Did he say who was getting married, or where all the people were?"
+        },
+        {
+          "id": "s11_04",
+          "stage": "counter",
+          "speaker": "J",
+          "emotion": "terrified",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "All I saw were his eyes. The scarf came up to here. He walked right in front of my lights, up the veranda steps. I could see those steps through the holes in his coat."
+        },
+        {
+          "id": "s11_05",
+          "stage": "counter",
+          "speaker": "W",
+          "emotion": "worried",
+          "gesture": "point",
+          "camera": "reverse close",
+          "dialogue": "Raju, my rounds end at Rampal Gupta's house. His son pays a neighbor to look in on him. I lift him myself when his bedding wants changing."
+        },
+        {
+          "id": "s11_06",
+          "stage": "countershock",
+          "speaker": "W",
+          "emotion": "terrified",
+          "gesture": "still",
+          "camera": "push close",
+          "dialogue": "Rampal has been paralyzed for years. He can't get out of bed. He couldn't walk ahead of your truck, climb those steps, or carry so much as a handful of flour."
+        },
+        {
+          "id": "s11_07",
+          "stage": "counter",
+          "speaker": "J",
+          "emotion": "terrified",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "Then who was standing there? He held those bundles out to me. My fingers touched his. I thought his skin was cold because he'd been waiting outside."
+        },
+        {
+          "id": "s11_08",
+          "stage": "counter",
+          "speaker": "R",
+          "emotion": "urgent",
+          "gesture": "cash",
+          "camera": "reverse close",
+          "dialogue": "Open the big one. Give it here, my hands are steady enough. It's cardboard, that's all. Get your nail under the edge and it'll come right off."
+        },
+        {
+          "id": "s11_09",
+          "stage": "toy",
+          "speaker": "R",
+          "emotion": "terrified",
+          "gesture": "open",
+          "camera": "downward insert",
+          "dialogue": "Ah! Look at the print! Play money? The children buy sheets of these to play shop! I've emptied my storeroom for a handful of colored paper."
+        },
+        {
+          "id": "s11_10",
+          "stage": "envelope",
+          "speaker": "N",
+          "emotion": "uneasy",
+          "gesture": "still",
+          "camera": "medium close",
+          "dialogue": "The notes fluttered under the counter. One thing fell heavier. It was a dusty envelope, his name written across it in a rusty red hand."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "The red letter",
+      "in_frame": 22104,
+      "out_frame": 24240,
+      "shots": [
+        {
+          "id": "s12_01",
+          "stage": "letter",
+          "speaker": "R",
+          "emotion": "worried",
+          "gesture": "letter",
+          "camera": "letter insert",
+          "dialogue": "Mr. Gupta, your greedy eyes chased profit even at midnight. You sent a poor boy where you wouldn't go yourself. Tomorrow morning the rations in my house will feed the helpless elders at the village old-age home."
+        },
+        {
+          "id": "s12_02",
+          "stage": "letter",
+          "speaker": "G",
+          "emotion": "calm",
+          "gesture": "letter",
+          "camera": "letter insert",
+          "dialogue": "The price of your greed is these paper notes. The price of innocent Raju's hard work is the real five thousand rupees in this envelope. See that they reach the hands that earned them."
+        },
+        {
+          "id": "s12_03",
+          "stage": "real",
+          "speaker": "N",
+          "emotion": "calm",
+          "gesture": "cash",
+          "camera": "overhead insert",
+          "dialogue": "Ten crisp five-hundred-rupee notes slid onto the counter. Raju smoothed one corner with his thumb. For the first time that night, his hands had stopped shaking."
+        },
+        {
+          "id": "s12_04",
+          "stage": "counter",
+          "speaker": "W",
+          "emotion": "calm",
+          "gesture": "open",
+          "camera": "medium close",
+          "dialogue": "The old Seth who owned that mansion used to take food to the elders. He died before he could keep his last promise to them. I've passed his gate through twenty winters. Tonight, at last, his kitchen has something in it."
+        },
+        {
+          "id": "s12_05",
+          "stage": "counter",
+          "speaker": "J",
+          "emotion": "earnest",
+          "gesture": "cash",
+          "camera": "reverse close",
+          "dialogue": "I'll take Ma her medicine when the chemist opens. After that I'll go to the home. They'll need somebody to carry those ten sacks down from the veranda."
+        },
+        {
+          "id": "s12_06",
+          "stage": "ending",
+          "speaker": "R",
+          "emotion": "terrified",
+          "gesture": "head",
+          "camera": "slow pullback",
+          "dialogue": "Oh God. I wanted double profit so badly I never asked why a wedding had no address. I struck a midnight deal with a ghost, and lost my whole stock to a wandering spirit."
+        }
+      ]
+    }
+  ]
+}
