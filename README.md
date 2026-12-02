@@ -69,3 +69,7 @@ python3.12 build.py --from-stage render --jobs 3
 | 12:34 | A voice on the main road |
 | 13:17 | Two bundles |
 | 15:21 | The red letter |
+
+## Episode 4 — The Lighthouse That Remembered
+
+[Episode 4 source and render instructions](episode-04/README.md). A standalone original coastal mystery with new characters, scenery, and Kokoro Onyx narration and dialogue. Its dedicated GitHub Actions workflow renders the film independently of the earlier episodes.

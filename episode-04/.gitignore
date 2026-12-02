@@ -1,0 +1,9 @@
+.models/
+prepared/
+preview/
+reels/
+output/
+qa/
+__pycache__/
+*.pyc
+.venv/
