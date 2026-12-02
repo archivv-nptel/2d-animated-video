@@ -25,7 +25,9 @@ def one(sc,edition):
         fcntl.flock(lock,fcntl.LOCK_EX)
         if target.exists() and stamp.exists() and stamp.read_text()==edition:
             cmd=["ffprobe","-v","error","-select_streams","v:0","-show_entries","stream=nb_frames","-of","csv=p=0",str(target)]
-            if subprocess.check_output(cmd,text=True).strip()==str(frames):return "Cached "+name
+            probe = subprocess.run(cmd, capture_output=True, text=True)
+            if probe.returncode == 0 and probe.stdout.strip() == str(frames):
+                return "Cached "+name
         with open(WORK/"logs"/("render-"+name+".log"),"w") as log:
             subprocess.run(["node","pipeline/render.mjs",str(sc["id"])],stdout=log,stderr=subprocess.STDOUT,check=True)
         stamp.write_text(edition)
