@@ -1,0 +1,16 @@
+.models/
+.render/
+.tools/
+node_modules/
+assets/
+audio/
+lip_sync/
+prepared/
+preview/
+voiced-preview/
+reels/
+output/
+qa/
+__pycache__/
+*.pyc
+.venv/

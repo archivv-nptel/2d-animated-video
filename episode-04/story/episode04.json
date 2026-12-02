@@ -1,0 +1,210 @@
+{
+  "title": "The Lighthouse That Remembered",
+  "episode": 4,
+  "fps": 24,
+  "voice": "am_onyx",
+  "cast": {
+    "N": {
+      "name": "Narrator",
+      "speed": 0.94
+    },
+    "M": {
+      "name": "Milo Vale",
+      "speed": 1.05
+    },
+    "I": {
+      "name": "Ivo Flint",
+      "speed": 0.9
+    },
+    "E": {
+      "name": "The Echo",
+      "speed": 0.84
+    }
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "A signal in the fog",
+      "location": "harbor",
+      "shots": [
+        {
+          "speaker": "N",
+          "text": "On the northern coast, the lighthouse had been dark for thirty years. Then one evening, a light began to turn. Not toward the sea, but toward the town."
+        },
+        {
+          "speaker": "M",
+          "text": "Ivo, look at the tower. Three short flashes, then one long one. That is a distress signal."
+        },
+        {
+          "speaker": "I",
+          "text": "The power cable was cut before you were born. Nobody should be able to send a signal from there."
+        },
+        {
+          "speaker": "N",
+          "text": "Milo took his lantern. The old fisherman took a coil of rope. Together they followed the light."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The drowned road",
+      "location": "causeway",
+      "shots": [
+        {
+          "speaker": "N",
+          "text": "A narrow stone causeway appeared at low tide. The waves struck its sides, but the footsteps ahead of them made no splash."
+        },
+        {
+          "speaker": "M",
+          "text": "Someone has been walking here. The footprints are dry, even where the water just passed."
+        },
+        {
+          "speaker": "I",
+          "text": "Keep your lantern high. And whatever you hear, do not follow a voice into the sea."
+        },
+        {
+          "speaker": "E",
+          "text": "The light is late. Please hurry. The light is late."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Room of lost names",
+      "location": "entry",
+      "shots": [
+        {
+          "speaker": "N",
+          "text": "Inside the tower, a wall of brass nameplates reflected the lantern. Every plate was dated the same winter night."
+        },
+        {
+          "speaker": "M",
+          "text": "These are the names of the crew of the North Star. My grandfather told me that ship never reached the harbor."
+        },
+        {
+          "speaker": "I",
+          "text": "I was on the rescue boat. We searched until morning. We never found the ship."
+        },
+        {
+          "speaker": "N",
+          "text": "At the end of the wall was a fresh nameplate. It bore Ivo's name, and the date was tonight."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The radio with no wire",
+      "location": "radio",
+      "shots": [
+        {
+          "speaker": "N",
+          "text": "The radio room smelled of salt and wet iron. A receiver crackled on a desk, though its cable ended in a broken plug."
+        },
+        {
+          "speaker": "E",
+          "text": "Lighthouse, this is the North Star. We cannot see the harbor. Are you still there?"
+        },
+        {
+          "speaker": "M",
+          "text": "They think it is still that night. Ivo, can we answer them?"
+        },
+        {
+          "speaker": "I",
+          "text": "I remember this voice. I heard the call thirty years ago. I was too afraid to tell anyone the truth."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The missing lens",
+      "location": "stairs",
+      "shots": [
+        {
+          "speaker": "N",
+          "text": "The stairs wound upward through the tower. On each landing, a shadow of a ship passed behind the windows."
+        },
+        {
+          "speaker": "I",
+          "text": "The lens cracked during the storm. I carried the spare away to sell it. When the ship called, I had nothing to light."
+        },
+        {
+          "speaker": "M",
+          "text": "You cannot change what happened. But you can help them find the way now. Where is the spare lens?"
+        },
+        {
+          "speaker": "I",
+          "text": "Hidden in the storeroom. I never sold it. I was too ashamed to touch it again."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "A light for the lost",
+      "location": "lantern",
+      "shots": [
+        {
+          "speaker": "N",
+          "text": "They carried the lens to the top of the tower. Milo slid the glass into its iron frame, and Ivo turned the old handle."
+        },
+        {
+          "speaker": "M",
+          "text": "The mirror is turning. Point the beam toward the harbor, not the cliffs."
+        },
+        {
+          "speaker": "I",
+          "text": "North Star, follow the light. This time I will keep it burning until you are home."
+        },
+        {
+          "speaker": "E",
+          "text": "We see you, lighthouse. Thank you. We can see the harbor."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "The last crossing",
+      "location": "sea",
+      "shots": [
+        {
+          "speaker": "N",
+          "text": "A ship of pale light emerged from the fog. Its sails were torn, but the crew stood calmly along the deck."
+        },
+        {
+          "speaker": "I",
+          "text": "I am sorry. I should have been here. I should never have let the light go out."
+        },
+        {
+          "speaker": "E",
+          "text": "You cannot bring back our years. But you have brought us home. Let the light guide the living now."
+        },
+        {
+          "speaker": "N",
+          "text": "The ship sailed through the harbor mouth and dissolved into a thousand golden sparks. On the wall below, Ivo's name disappeared."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The keeper at dawn",
+      "location": "dawn",
+      "shots": [
+        {
+          "speaker": "N",
+          "text": "At sunrise, the town found the tower shining again. The old fisherman had stayed to oil the gears and clean the glass."
+        },
+        {
+          "speaker": "M",
+          "text": "Will you keep the lighthouse open, Ivo?"
+        },
+        {
+          "speaker": "I",
+          "text": "Every night. And if a ship calls for help, I will answer."
+        },
+        {
+          "speaker": "N",
+          "text": "From that day, no sailor lost the way home. But on the anniversary of the storm, the radio still whispered a quiet thank you."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "the-midnight-deal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "@openbone/cli": "0.4.15",
+    "@openbone/core": "0.4.15",
+    "@openbone/render-canvas": "0.4.15",
+    "@openbone/runtime": "0.4.15",
+    "@resvg/resvg-js": "2.6.2"
+  }
+}
